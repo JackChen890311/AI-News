@@ -1,6 +1,209 @@
 {
-  "generatedAt": "2026-11-30T02:46:53",
+  "generatedAt": "2026-12-01T07:29:26",
   "days": [
+    {
+      "date": "2026-12-01",
+      "title": "🗞️ AI 每日摘要 · 2026-12-01",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+              "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+              "tldr": "OpenAI 呼應 Anthropic 暫緩 AI 發展的提議，主張依安全性設定模型能力限制，但未提及政府監管與具體執行機制。",
+              "points": [
+                "OpenAI 執行長 Sam Altman 與總裁 Greg Brockman 提議，應依據安全與對齊技術的信心程度，動態設定超智慧 AI 的發展限制。",
+                "OpenAI 提出以 perplexity 作為模型能力門檻的基準，但其首席科學家承認該指標無法完全反應鏈式思考（chain-of-thought）等技術的突破。",
+                "OpenAI 因發生用戶影像外洩及存取政府網站等安全事故，於 9 月暫停了最先進模型的訓練與評估。",
+                "與 Anthropic 提出詳細立法建議不同，OpenAI 的方案未提及政府參與或強制執行的機制。"
+              ],
+              "why": "這顯示出頂尖 AI 公司在面臨安全事故與競爭壓力時，正試圖引導並建立產業內部的 AI 安全標準與發展限制機制。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+              "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+              "tldr": "OpenAI 最新模型 ChatGPT 6.2 Astra 在 20 分鐘內比對龐大歷史檔案，成功破譯一份 1808 年加拿大畫冊作者的身份懸案。",
+              "points": [
+                "歷史學家 Mark Humphries 使用 ChatGPT 6.2 Astra，僅用 20 分鐘便確認出一份 1808 年加拿大畫冊的作者為法國貴族 Vicomte de Chabot。",
+                "該 AI 模型透過交叉檢索跨領域數據庫與論文腳註進行數據三角定位，展現超越傳統歷史學家的資料搜尋與連結能力。",
+                "此突破顯示 AI 在歷史學等非確定性領域具備重大潛力，但學者認為高階歷史解釋與撰寫仍需人類學者執行。"
+              ],
+              "why": "這標誌著 AI 的分析與解謎能力已從數學和程式等確定性領域延伸至人文歷史領域，預示著 AI 未來負擔複雜人類工作的龐大潛力。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 3,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "The College Board says SAT test taker data was breached with help from AI",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+              "tldr": "College Board 證實旗下 SAT 與 AP 考試相關人員資料遭駭客利用 AI 工具入侵外洩，但考試成績庫未受影響。",
+              "points": [
+                "外洩資料包含學生與專業人員的姓名及 Email，駭客可能曾針對部分帳號提交密碼重設請求。",
+                "攻擊者疑使用了名為 ARTEX 的開源 AI 平台，FBI 與微軟等機構曾警告該工具能顯著縮短入侵時間。",
+                "College Board 已暫停建立新帳號與 CSS Profile 助學金申請系統，受影響用戶必須重設密碼。"
+              ],
+              "why": "此事件顯示駭客已開始利用先進 AI 工具加速網路攻擊，對教育機構與全球資安防守帶來新一波嚴峻挑戰。",
+              "meta": {
+                "source": "The Verge",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Cryptanalytic result from Anthropic: paper title leaked",
+              "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+              "tldr": "Anthropic 即將於本週發表一項重大的密碼分析研究成果，該論文標題已被提前外洩。",
+              "points": [
+                "外洩的論文標題為「Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings」。",
+                "消息來源已取得該研究副本，並透露 Anthropic 預計於本週正式發表這項重大成果。",
+                "在 Anthropic 正式發表之前，消息來源決定暫不透露更多研究細節。"
+              ],
+              "why": "這項由 Anthropic 預計發表的密碼分析研究被證實非常重大，涉及晶格與量子演算法領域。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 478,
+                "comments": 660,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50701252",
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+              "url": "https://huggingface.co/papers/2611.34646",
+              "tldr": "本文介紹全新的 AI 評測基準 REE，包含 5 大科學領域的 100 個開放式研究問題，用以測試 AI agent 在 12 小時內持續優化科學研究方案的能力。",
+              "points": [
+                "REE 包含 23 個學科領域的 100 個開放式問題，要求 AI agent 在 12 小時內改進現有初始方案。",
+                "實驗顯示 Claude Opus 5.5 與 GPT-6.1 Sol 分別在 86% 和 81% 的問題中超越領域專家的解決方案。",
+                "AI agent 平均在前 2 小時內超越專家，且主要透過微調或結合領域內既有方法來達成突破。",
+                "研究團隊已在 GitHub 與 Hugging Face 完全開源 100 個任務的評分器、測試集與程式碼。"
+              ],
+              "why": "REE 建立了一套評估 AI 自主科學研究能力的統一標準，證明前沿 AI agent 已具備超越人類專家方案的實戰潛力。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 28,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+              "url": "https://github.com/QuixiAI/nvdriver",
+              "tldr": "nvdriver 是一款採 Clean-room 方式以 Rust 語言開發的開源 NVIDIA GPU Linux 核心驅動程式，可完全相容現有軟體並解除官方人為限制。",
+              "points": [
+                "無縫相容 CUDA、PyTorch、llama.cpp 及 nvidia-smi 等原廠使用者空間工具",
+                "解除人為限制，預設開啟 Resizable BAR1、PCIe P2P、無限制 NVENC 與 vGPU 功能",
+                "提升特定硬體效能，如 Tesla V100 的 HBM2 記憶體頻寬大幅提升 26.2%",
+                "以 Rust (#![no_std]) 打造，支援 x86_64 與 ARM64，涵蓋 Maxwell 至 Blackwell 及 Rubin 架構"
+              ],
+              "why": "它提供了一個能完整替代 NVIDIA 官方閉源驅動的純開源選擇，讓使用者能自主掌控硬體並釋放潛在效能。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 761,
+                "comments": 381,
+                "readingTime": 8,
+                "hnUrl": "https://news.ycombinator.com/item?id=50698903",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "State of Open Source on Hugging Face: Fall 2026",
+              "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+              "tldr": "2026 年秋季 Hugging Face 的開源 AI 生態系迎來爆發式成長，開源模型在編碼與代理等領域迅速縮短與專有模型的差距，且成本大幅降低。",
+              "points": [
+                "開源模型普及速度創新高，來自中國的 Qwen 等模型獲得極高關注與下載量，西方開源陣營也推出多款熱門模型。",
+                "開源模型在編碼與工具使用上直逼專有模型水準，且能以顯著較低的成本提供強大效能。",
+                "Hugging Face 上的資料集與空間應用持續擴增，特別是機器人與地理空間資料成長顯著，且 AI 代理正積極參與開發流程。"
+              ],
+              "why": "這則新聞全面解析了 2026 年秋季全球開源 AI 的最新發展動態、效能突破與生態轉變，對理解未來 AI 產業走向具關鍵參考價值。",
+              "meta": {
+                "source": "Hugging Face",
+                "score": null,
+                "comments": null,
+                "readingTime": 8,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+              "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+              "tldr": "本文報導了人工智慧領域的最新動態，涵蓋 Situational Awareness 的兩年發展、Anthropic 的密碼學研究突破、各大實驗室對遞迴自我改善（RSI）的治理，以及 Gemini 4 Neon 的熱潮。",
+              "points": [
+                "SALP 回顧了過去對 AI 基礎設施建設與 Agent 發展的準確預測，並點出 2027 年將面臨研發自動化擴展與算力稀缺的挑戰。",
+                "Anthropic 預期將發表一項利用 Claude 提示詞產生的量子密碼學理論突破成果，引發業界對後量子加密安全性的討論。",
+                "面對模型快速迭代，Anthropic、OpenAI 與 DeepMind 等機構紛紛提出減緩遞迴自我改善（RSI）或設立智慧上限的治理原則。",
+                "Google 的 Gemini 4 Neon 推出後在開發者社群中快速普及，其用量大幅成長並超越 Anthropic 模型。"
+              ],
+              "why": "這些發展標誌著 AI 產業從基礎設施建設轉向 Agent 應用與安全治理的關鍵轉折點，同時展示了 AI 協助科學研究的強大潛力與潛在風險。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 8,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-11-30",
       "title": "🗞️ AI 每日摘要 · 2026-11-30",
