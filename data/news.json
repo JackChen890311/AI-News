@@ -1,6 +1,203 @@
 {
-  "generatedAt": "2026-12-02T16:15:28",
+  "generatedAt": "2026-12-03T01:40:50",
   "days": [
+    {
+      "date": "2026-12-03",
+      "title": "🗞️ AI 每日摘要 · 2026-12-03",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Objections to \"AI\"",
+              "url": "https://eugenrochko.com/robots",
+              "tldr": "作者從倫理、個人與社會三個層面，詳細闡述了他對使用 Large Language Models 的強烈反對與擔憂。",
+              "points": [
+                "LLMs 涉及盜用創作者作品進行訓練，並帶來嚴重的能源浪費與數位污染問題。",
+                "過度依賴 LLMs 會助長孤立、導致人類技能退化，並剝奪創作過程中的學習機會。",
+                "LLMs 會壓平多元文化，並對未來世代的批判性思考與教育水準造成毀滅性影響。"
+              ],
+              "why": "這篇文章反映了科技界資深人士對當前 AI 熱潮的核心批判，凸顯了技術發展背後被忽視的倫理與社會危機。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 385,
+                "comments": 534,
+                "readingTime": 6,
+                "hnUrl": "https://news.ycombinator.com/item?id=50729515",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "The Bitter Lesson Ate Your AI Factory",
+              "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+              "tldr": "本文指出「苦澀的教訓（bitter lesson）」再次印證：過度設計的 AI 工作流程與工廠模式，終將被更強大且聰明的前沿模型所淘汰。",
+              "points": [
+                "強大的前沿 AI 模型（如 Opus 5.5、GPT-5.4）的演進，讓 Prompt Engineering、TDD 與規範驅動等複雜工作流變得無用。",
+                "基準測試顯示，過多的限制與規則反而會抑制尖端 AI 模型的表現，簡潔直接的提示詞效果往往優於 AI 工廠框架。",
+                "AI 模型迭代速度極快，工作流程與教材極易過時，開發者應關注最新前沿模型的發布，而非過度架構限制框架。"
+              ],
+              "why": "提醒 AI 開發者與團隊切勿過度設計複雜的 AI 工作流程與限制工具，因為前沿模型的快速進步會隨時淘汰這些技術鏈。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 281,
+                "comments": 234,
+                "readingTime": 4,
+                "hnUrl": "https://news.ycombinator.com/item?id=50727922",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+              "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+              "tldr": "Sonar CEO Tariq Shaukat 在 AI Dev 大會指出，雖然 AI 讓撰寫程式碼變得輕而易舉，但要驗證品質與確保架構相容仍極具挑戰，軟體開發依舊需要人類工程師進行關鍵把關。",
+              "points": [
+                "單靠增加 AI Agent 無法解決程式碼驗證問題，多次執行時模型常出現不一致的判定，且會大幅增加 token 成本與時間。",
+                "大型企業軟體開發將多數採用 Dim factories 模式，依風險程度劃分，低風險部分高度自動化，重要或受法規監管部分則維持嚴格的人類監督。",
+                "人類工程師的角色將從編寫實際程式碼，轉變為定義系統架構、提供開發上下文以及設計與執行嚴謹的驗證流程。"
+              ],
+              "why": "這則新聞揭示了 AI 時代下軟體開發的真正痛點從「生成程式碼」轉向「品質與安全驗證」，為企業與工程師轉型提供了實用的發展觀點。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 5,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+              "url": "https://huggingface.co/blog/allenai/molmoweb2",
+              "tldr": "MolmoWeb 2 是一系列開源的視覺化網路代理模型，結合強化學習與監督式訓練，能處理複雜的長流程網頁任務並具備優異的安全拒絕能力。",
+              "points": [
+                "推出了三種尺寸的模型權重與訓練資料，從 4B 到最強的 27B 模型。",
+                "透過非同步強化學習（RL）與 MolmoWebMix 2 資料集，顯著提升複雜任務的完成率。",
+                "在安全性方面表現優異，27B 模型能拒絕 95.5% 的有害請求。"
+              ],
+              "why": "MolmoWeb 2 提供了一套完整的開源訓練食譜與程式碼，讓研究人員與開發者能打造並客製化屬於自己的強大視覺化網頁代理。",
+              "meta": {
+                "source": "Hugging Face",
+                "score": null,
+                "comments": null,
+                "readingTime": 7,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+              "url": "https://huggingface.co/papers/2612.01681",
+              "tldr": "Self-Context 是一個基於圖結構的即插即用框架，讓 LLM 透過可編輯工作圖與歷史折疊/展開機制自主管理上下文，提升長任務 Agent 的效率與表現。",
+              "points": [
+                "包含圖管理與歷史管理，可記錄探索嘗試並透過 fold 與 unfold 實現可逆的歷史摘要與還原。",
+                "採用即插即用設計，無需重新訓練 LLM 權重或修改原生的 Harness 框架。",
+                "在 Qwen3.8-27B 的評測中表現優異，在 9 種方法中排名第一，成功提升任務勝率並大幅減少互動輪數。"
+              ],
+              "why": "該技術有效解決長任務 Agent 常遇到的上下文污染與資訊噪音問題，能在降低運算輪數成本的同時保持決策連貫性。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 16,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Show HN: Kuriko – AI-built internal tools in your cloud with SSO, RBAC and RLS",
+              "url": "https://github.com/UseKuriko/kuriko",
+              "tldr": "Kuriko 是一款開源內部工具託管平台，讓員工能透過 AI 助手（如 Claude Code）建立工具，並整合 SSO 與嚴格數據權限控管。",
+              "points": [
+                "整合 Claude Code、Cursor 等 MCP 應用，可直接透過 AI 生成、預覽與部署內部工具。",
+                "提供免費雲端自託管（如 Google Cloud）與 Kuriko 代管服務，採用 Apache License 2.0 開源授權。",
+                "工具僅能透過 Kuriko 的網關存取數據，保護憑證不外洩並執行 RBAC 與 RLS 數據遮蔽規則。",
+                "支援將存取權限控管寫成 policy.yaml（Policy as Code），並相容 Google Workspace、Okta 等 OIDC 提供者。"
+              ],
+              "why": "它降低了企業利用 AI 打造內部工具的門檻，同時透過網關與代碼化權限管理確保企業數據安全。",
+              "meta": {
+                "source": "HN Show",
+                "score": 6,
+                "comments": 2,
+                "readingTime": 9,
+                "hnUrl": "https://news.ycombinator.com/item?id=50730064",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: Drawdy – A fast, extensible whiteboard for people and AI",
+              "url": "https://drawdy.io",
+              "tldr": "Show HN: Drawdy – A fast, extensible whiteboard for people and AI",
+              "points": [],
+              "why": null,
+              "meta": {
+                "source": "HN Show",
+                "score": 5,
+                "comments": 2,
+                "readingTime": null,
+                "hnUrl": "https://news.ycombinator.com/item?id=50728873",
+                "summarized": false,
+                "summaryMode": ""
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+              "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+              "tldr": "Google DeepMind 的 Melvin Johnson 與 Omar Sanseviero 分享 Gemini 4 如何透過後訓練與內部測試學習處理真實工程任務。",
+              "points": [
+                "探討 Gemini 4 在處理多天數工程任務與程式碼修補（patch）時的評估標準與挑戰。",
+                "說明 Google 內部超過十萬名 Antigravity 使用者如何透過實際反饋塑造 AI 的後訓練（post-training）。",
+                "解析 TPU 軟硬體協同設計、Gemma 3n 的每層嵌入技術以及基準測試的設計細節。"
+              ],
+              "why": "揭示了 Google DeepMind 如何結合內部真實工程場景與軟硬體整合，提升 AI Agent 解決複雜軟體工程問題的能力。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-02",
       "title": "🗞️ AI 每日摘要 · 2026-12-02",
