@@ -1,6 +1,206 @@
 {
-  "generatedAt": "2026-12-03T01:40:50",
+  "generatedAt": "2026-12-04T05:41:12",
   "days": [
+    {
+      "date": "2026-12-04",
+      "title": "🗞️ AI 每日摘要 · 2026-12-04",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+              "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+              "tldr": "MiniMax發布MiniMax-M4開源多模態MoE模型，具備2.74T總參數與1M上下文視窗，並在運算效率與代理任務上展現強大效能。",
+              "points": [
+                "MiniMax-M4為開源多模態MoE模型，具備2.74T總參數與66B活躍參數，支援1M-token上下文視窗。",
+                "導入MiniMax Sparse Attention 2 (MSA2)與MFlashKV，解決HBM容量限制並允許KV快取卸載至SSD。",
+                "採用scale-out-then-scale-in策略，透過多教師線上策略蒸餾（MOPD）整合多領域專家模型能力。",
+                "在長序列編程與agentic任務表現出色，且在Ascend 950DT加速器上實現高吞吐量與低延遲。"
+              ],
+              "why": "此模型突破了開源模型的智慧邊界，並透過軟硬體共同設計大幅提升了大型AI模型的運算與推理效率。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 339,
+                "comments": 113,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50747624",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+              "url": "https://openai.com/business/customer-stories/intuit",
+              "tldr": "Intuit 與 OpenAI 合作開發了名為 NightFalcon 的 AI 安全審查系統，結合業務情境與資安能力來自動化檢測複雜工作流程中的安全漏洞。",
+              "points": [
+                "NightFalcon 結合 Intuit 的業務情境與 OpenAI 的模型能力，自動化調查並修復跨服務與儲存庫的安全漏洞。",
+                "Intuit 報告指出，NightFalcon 的發現中有 87% 是被證實並修復的漏洞，其餘則被評估為良性。",
+                "該系統能尋找授權漏洞、過度權限與缺少身份驗證等問題，並將其開源供其他安全團隊使用。"
+              ],
+              "why": "隨著 AI 加速程式碼產出，跨服務的複雜工作流程更容易產生安全漏洞，NightFalcon 能有效自動化審查並減輕工程師的負擔。",
+              "meta": {
+                "source": "OpenAI",
+                "score": null,
+                "comments": null,
+                "readingTime": 4,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "The most important indicator in AI hasn’t turned red yet",
+              "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+              "tldr": "儘管面臨Nvidia醜聞與對中晶片新規等挑戰，目前AI算力需求與GPU租賃價格仍保持穩定，顯示AI泡沫破裂的跡象尚未出現。",
+              "points": [
+                "SemiAnalysis、SiliconData與Ornn等指數顯示，GPU現貨租賃價格保持平穩，未受近期新規與醜聞影響。",
+                "Nvidia B200晶片每小時租金甚至有所上升，顯示短期內AI算力需求並未枯竭。",
+                "市場仍存在隱憂，包括晶片交付過剩風險、token價格下跌以及Jevons Paradox效益放緩等挑戰。"
+              ],
+              "why": "GPU租賃價格是評估AI經濟與泡沫風險的最重要指標，目前該指標尚未轉紅，對判斷AI產業走向至關重要。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 4,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+              "url": "https://huggingface.co/papers/2612.04362",
+              "tldr": "研究團隊推出了 EmbodiVerse，這是第一個專注於開放世界實體與任務情境的大規模物理 AI 評測基準。",
+              "points": [
+                "包含跨越 143 種不同實體的 1,000 項任務，透過 real-to-sim 管道建立。",
+                "評估在配置資訊缺失、感測器及致動器故障等實際部署干擾下的適應能力。",
+                "實驗顯示前沿基礎模型具備實體意識，但在精確接觸控制與動態穩定上仍具挑戰。"
+              ],
+              "why": "EmbodiVerse 的開源為推動開放世界中的物理 AI 發展提供了一個共享的評測平台。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 172,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "How we measure alignment",
+              "url": "https://openai.com/index/how-we-measure-alignment",
+              "tldr": "OpenAI 探討了評估模型 alignment 的三種主要方法，包含靜態 evals、生產環境行為觀察及使用 AI 進行對抗性審查，以應對日益複雜的模型風險。",
+              "points": [
+                "透過靜態 evals 追蹤已知風險，涵蓋規避限制、誤導用戶與不當行為等面向。",
+                "結合訓練與部署過程的觀察，監控真實任務中的違規行為與新興風險。",
+                "利用 AI 代理進行對抗性審查，主動探測模型可能出現的重大對齊失誤。"
+              ],
+              "why": "無法窮舉測試所有情況，因此必須透過多種互補的測量方法來確保模型在陌生環境中的行為符合預期。",
+              "meta": {
+                "source": "OpenAI",
+                "score": null,
+                "comments": null,
+                "readingTime": 5,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Show HN: Mallard 1.0 – Qwen 3.8 with 5.2x smaller KV cache, similar performance",
+              "url": "https://huggingface.co/obitresearch/Obit-Mallard-1.0-27B",
+              "tldr": "Obit Research 推出的 Mallard 1.0-27B 模型基於 Qwen3 架構，大幅縮減 KV 快取體積並維持高效能。",
+              "points": [
+                "KV 快取大小縮減 5.2 倍，在 262k 長脈絡下快取僅佔 3.32 GB。",
+                "採用多頭潛在注意力（MLA）與稀疏注意力機制，降低記憶體消耗。",
+                "支援透過 Hugging Face、llama.cpp、vLLM 與 SGLang 等多種工具與框架執行。"
+              ],
+              "why": "它讓消費級 GPU 也能在完整 262k 長脈絡下運行大語言模型，大幅降低硬體門檻。",
+              "meta": {
+                "source": "HN Show",
+                "score": 7,
+                "comments": 0,
+                "readingTime": 7,
+                "hnUrl": "https://news.ycombinator.com/item?id=50750116",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: I automated saying yes to Claude Code",
+              "url": "https://yesman.drake.dev/",
+              "tldr": "開發者推出名為 Yesman 的 Claude Code 外掛，能自動對 AI 的暫停給予無條件的正面回應以省去手動確認。",
+              "points": [
+                "提供簡單指令即可安裝與啟用 Yesman 外掛",
+                "支援設定次數、時間限制或狀態查詢",
+                "運作時會消耗額外 Token，且有連續 8 次未執行工具就會終止的限制"
+              ],
+              "why": "這款外掛自動化了開發者在使用 Claude Code 時最重複的暫停確認動作，提升了工程效率。",
+              "meta": {
+                "source": "HN Show",
+                "score": 6,
+                "comments": 11,
+                "readingTime": 2,
+                "hnUrl": "https://news.ycombinator.com/item?id=50739577",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+              "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+              "tldr": "Nvidia 執行長黃仁勳向參議院表示，Nvidia 於 2025 年 6 月停止向馬來西亞資料中心 Megaspeed 供應晶片，因其拒絕接受設備檢查以防範晶片走私至中國。",
+              "points": [
+                "Nvidia 於 2025 年 6 月對 Megaspeed 斷供 AI 晶片，因懷疑其拒絕檢查設備並涉及晶片走私至中國。",
+                "黃仁勳在參議院聽證會上指出，禁令是由 Nvidia 的 general counsel Tim Teter 所決定。",
+                "Megaspeed 同時也因黃仁勳與前執行長 Alice Huang 的婚外情調查而備受關注。"
+              ],
+              "why": "此事件揭露了跨國科技巨頭在防範 AI 晶片非法流向中國時面臨的審查挑戰與內部決策機制。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-03",
       "title": "🗞️ AI 每日摘要 · 2026-12-03",
