@@ -1,6 +1,205 @@
 {
-  "generatedAt": "2026-12-04T05:41:12",
+  "generatedAt": "2026-12-05T03:17:29",
   "days": [
+    {
+      "date": "2026-12-05",
+      "title": "🗞️ AI 每日摘要 · 2026-12-05",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+              "url": "https://an.dywa.ng/ecc.html",
+              "tldr": "本文推測 NSA 近期發布針對 256-bit ECC 的安全警告，並非發現新漏洞，而是 LLM 重新發現了 NSA 自 2015 年起就隱瞞的密碼學缺陷。",
+              "points": [
+                "NSA 發布影響 256-bit ECC 的加密缺陷警告，作者認為主因是 LLM 已具備重現該漏洞的能力，迫使 NSA 無法繼續保密。",
+                "NSA 早在 2015 年即將 P-256 從核准標準剔除並建議業者轉向 PQC 或保留 RSA，顯示其當時已掌握 ECC 特定弱點。",
+                "Curve25519 與 P-256 廣泛應用於 Chrome、Signal、WhatsApp 等主流軟體，該漏洞將嚴重威脅網路流量的加密安全。",
+                "情報機構過去強烈反對 ECC 與 PQC 的混合加密方案，可能也是因為早就知道 ECC 本身存在脆弱性。"
+              ],
+              "why": "由於 256-bit ECC 廣泛應用於全球主流通訊與網路軟體，若其缺陷被 AI 普及重現，將對現有的全球網路通訊安全造成重大衝擊。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 397,
+                "comments": 261,
+                "readingTime": 5,
+                "hnUrl": "https://news.ycombinator.com/item?id=50762585",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+              "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+              "tldr": "一名使用者因 GCP 的 AI 預算警示延遲 10 小時發送而產生 7.6 萬美元巨額帳單並遭追討，引發社群討論。",
+              "points": [
+                "GCP 原本應在 20 分鐘發出的 AI 預算警示延遲了 10 小時，導致使用者收到 7.6 萬美元帳單並被送交催收機構。",
+                "社群指出雲端服務缺乏硬性上限（hard caps）的預算警示機制，容易讓使用者承擔無限扣款的風險。",
+                "網友建議應在自有系統內建安全防禦機制，或採用 CapEx 模式固定成本，防止 runaway 程式造成費用暴增。"
+              ],
+              "why": "這凸顯了雲端服務按需計費與警示延遲所帶來的巨大財務風險，促使開發者重新審視雲端架構的防護機制。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 456,
+                "comments": 251,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50760520",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "Expanding AI access for California’s public servants",
+              "url": "https://openai.com/index/expanding-ai-access-california-government",
+              "tldr": "OpenAI 與加州政府達成全州性合作協議，向州與地方政府公務員提供 AI 工具，以減少行政負擔並提升對 4,000 萬加州居民的服務效率。",
+              "points": [
+                "合格的加州政府機構可獲免除 ChatGPT Enterprise 每人每月平台費，並享有 50% 使用折扣且無最低用量限制。",
+                "公務人員可運用 AI 工具來協助審閱複雜文件、管理預算以及加速政府申請案的處理流程。",
+                "此合作屬於 OneGov 2.0 計畫的一部分，參考了 Minnesota 與 North Carolina 等州先前運用 ChatGPT 提升政務效率的經驗。"
+              ],
+              "why": "這代表公共部門大規模導入生成式 AI 的重要進展，能有效提升政府機關的營運效率並優化公共服務體驗。",
+              "meta": {
+                "source": "OpenAI",
+                "score": null,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+              "url": "https://huggingface.co/papers/2612.06310",
+              "tldr": "研究團隊提出免訓練的 DnA 框架，利用來源與目標 token 的非對稱性分開優化運算，將影片剪輯的 FLOPs 降低高達 10 倍並維持品質。",
+              "points": [
+                "研究發現來源特徵在去噪步驟與相鄰影格間比目標特徵更具冗餘性，存在顯著運算非對稱性。",
+                "提出免訓練框架 DnA，可獨立控制來源與目標 token 的特徵快取與時序 token 削減。",
+                "能在多種影片剪輯器與任務中，減少高達 10 倍的 FLOPs 運算量並同時維持影像視覺品質。"
+              ],
+              "why": "該研究解決了影片剪輯模型因重複處理既有影片而導致運算成本過高的問題，極大提升了影片生成的計算效率。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 22,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+              "url": "https://huggingface.co/papers/2612.05986",
+              "tldr": "ABot-World-0.5 透過擴展互動資料與模型容量，結合 Iris-5B 與 Halo-30B 模型，成功打造出具備可信物理智慧的互動式世界模型，並開源相關資源。",
+              "points": [
+                "研究發現數據量從 150K 擴展至 1.2M 可使整體物理可靠性提升兩倍以上，大幅改善重力等動態表現。",
+                "Halo-30B 僅需少 37.5% 的資料量即超越 Iris-5B，並具備優秀的多代理反應與長期記憶能力。",
+                "打造 closed-loop 全棧技術與 FantasyDecoder，能在 GPU 上實現 720p 24 FPS 的即時同步影音串流。",
+                "開源了 Iris-5B、Iris-BiT、FantasyDecoder 權重與程式碼，並提供線上 Live Demo 供測試。"
+              ],
+              "why": "該研究驗證了世界模型在物理規律與即時互動上的 scaling laws，為實現可信物理 AI 提供了完整的技術路線與開源生態。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 21,
+                "comments": null,
+                "readingTime": 3,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Show HN: Turaen / Local-first AI coding workspace for Windows",
+              "url": "https://turaen.com/",
+              "tldr": "Show HN: Turaen / Local-first AI coding workspace for Windows",
+              "points": [],
+              "why": null,
+              "meta": {
+                "source": "HN Show",
+                "score": 17,
+                "comments": 3,
+                "readingTime": null,
+                "hnUrl": "https://news.ycombinator.com/item?id=50760200",
+                "summarized": false,
+                "summaryMode": ""
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
+              "url": "https://www.padar.ai/",
+              "tldr": "Padar.ai 是一款專為 AI 編程 Agent 設計的多人協作工作區，讓團隊能同步觀看、參與並管理 AI Agent 的產品開發流程。",
+              "points": [
+                "提供團隊共享工作區與權限控管，成員可隨時加入 AI Agent 對話並進行協作",
+                "每個任務具備獨立隔離的 micro-VM 與 Docker 環境，並支援 Tailscale 本地埠轉發與資料快照",
+                "可無縫整合 Slack、Linear 及 Jira，直接從對話或專案管理工具自動啟動 AI Agent 任務",
+                "採用憑證隔離機制，防範 AI Agent 直接存取敏感的 GitHub、Linear 或 SSH 憑證"
+              ],
+              "why": "它解決了 AI 輔助開發工具在團隊協作、環境隔離與安全存取上的痛點，提升 AI Agent 融入實際軟體開發流程的效率。",
+              "meta": {
+                "source": "HN Show",
+                "score": 6,
+                "comments": 0,
+                "readingTime": 9,
+                "hnUrl": "https://news.ycombinator.com/item?id=50759296",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+              "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+              "tldr": "Artificial Analysis 推出全新的 Intelligence Index v5 評測系統，採用 60% 私有測試集以防模型刷榜，並發布開源 Token 路由器 Tokedex。",
+              "points": [
+                "Intelligence Index v5 將 60% 權重分配給私有測試集或未公開答案的評估，避免 AI 實驗室針對公開基準進行過度訓練。",
+                "導入 AA-Briefcase 等測試，透過讓 Agent 執行如製作投資委員會簡報等複雜多步驟任務，評估實際應用能力與真實成本。",
+                "推出開源 Token 路由器與網關 Tokedex，允許使用者根據基準分數設定品質底線，並自動路由至最低成本的合格模型。"
+              ],
+              "why": "此更新解決了 AI 模型針對公開基準測試過度優化的問題，為開發者提供更真實的模型效能評估與成本優化工具。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-04",
       "title": "🗞️ AI 每日摘要 · 2026-12-04",
