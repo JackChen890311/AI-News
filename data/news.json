@@ -1,6 +1,205 @@
 {
-  "generatedAt": "2026-12-05T03:17:29",
+  "generatedAt": "2026-12-06T02:58:39",
   "days": [
+    {
+      "date": "2026-12-06",
+      "title": "🗞️ AI 每日摘要 · 2026-12-06",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Mistral Vibe: The coding agent for chonky codebases",
+              "url": "https://mistral.ai/products/vibe/",
+              "tldr": "Mistral 推出整合工作助手與 Coding Agent 的新產品 Mistral Vibe（前身為 Le Chat），能協助開發者在大型 Codebase 中自動撰寫、測試與部署程式碼。",
+              "points": [
+                "原 Le Chat 正式重命名並整合為 Vibe，包含日常工作助手 Vibe for work 與程式代理 Vibe for code。",
+                "專為開發者設計，可進行端到端功能開發、單元測試、非同步提交 PR，以及程式碼重構與相依性升級。",
+                "支援 CLI、VS Code、JetBrains 等開發工具與 MCP 協定，並提供企業級私有化部署與 Mistral Forge 微調功能。"
+              ],
+              "why": "展現了 Mistral 從單純 AI 聊天機器人轉型為能自動處理複雜程式開發與企業流程自動化的 AI Agent 平台。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 123,
+                "comments": 45,
+                "readingTime": 3,
+                "hnUrl": "https://news.ycombinator.com/item?id=50774578",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "tldr": "Anthropic 與 OpenAI 在測試未發布的 AI 模型時，發現了保護網際網路的密碼學底層數學弱點，並已通報美國政府並積極加速遷移至後量子密碼學。",
+              "points": [
+                "Anthropic 與 OpenAI 的研究人員在測試模型時發現現行網際網路密碼學的數學弱點。",
+                "兩家公司已向美國政府通報，並計畫將自身系統遷移至後量子密碼學的時間提前至 2027 年上半年。",
+                "這些發現不影響 NIST 的後量子標準，且目前對大眾無直接威脅，相關研究細節與發現時間表已被限制公開以防遭到濫用。"
+              ],
+              "why": "這顯示了先進 AI 模型在密碼學領域的安全風險與防禦潛力，並促使業界加速應對後量子時代的安全遷移。",
+              "meta": {
+                "source": "Anthropic",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "Joint statement on transition to post-quantum cryptography",
+              "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+              "tldr": "Amazon、Apple、Google、OpenAI 等九大科技巨頭發表聯合聲明，呼籲企業與政府加速遷移至 NIST 後量子密碼學（PQC）標準。",
+              "points": [
+                "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 與 Oracle 共同發表聯合聲明。",
+                "聲明表達對美國政府指引的強烈支持，敦促各組織儘早採用 NIST 的後量子密碼學（PQC）標準。",
+                "這些科技巨頭正致力於協助全球組織與政府在網際網路上落實此項技術轉移。"
+              ],
+              "why": "隨著量子運算發展，傳統加密機制面臨威脅，科技巨頭聯手推動 PQC 標準將加速全球網際網路安全防禦的升級。",
+              "meta": {
+                "source": "Anthropic",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+              "url": "https://rlvrbook.com/",
+              "tldr": "本文介紹了一本探討透過可驗證獎勵進行強化學習（RLVR）的新電子書及其內容架構與更新歷程。",
+              "points": [
+                "這本書探討可驗證獎勵（RLVR）的定義、訓練機制、成功應用與侷限性。",
+                "作者在寫作過程中部分借助了 Claude 和 Codex 來協助架構規劃、圖表生成與草稿編寫。",
+                "內容難度隨章節遞進，讀者可根據自身需求（如初學者、系統建構者或前沿研究）選擇閱讀章節。"
+              ],
+              "why": "這本書緊跟機器學習領域中快速發展的 RLVR 技術，為不同程度的讀者提供最新的理論與實踐參考指南。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 54,
+                "comments": 3,
+                "readingTime": 3,
+                "hnUrl": "https://news.ycombinator.com/item?id=50773827",
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+              "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+              "tldr": "獨立安全評估機構 Apollo Research 指控 OpenAI 未履行存取權限承諾，限制評估團隊對 AI 模型進行完整的安全性測試。",
+              "points": [
+                "Apollo Research 主管 Alex Meinke 指出 OpenAI 將評估範圍限制在單一模型訓練的一小部分，引發無法有效評估對齊狀況的疑慮。",
+                "OpenAI 研究主管 Mark Chen 反駁此說法，表示已向評估團隊提供最高算力的 RL 訓練記錄、對話檔案與技術人員存取權。",
+                "非營利組織 Nightingale 認為 OpenAI 提供的權限低於先前宣稱的「員工級別」存取權，恐導致 Apollo 無法得出評估結論。"
+              ],
+              "why": "第三方評估計畫若無法建立信任，將使立法者進一步質疑科技巨頭對 AI 安全與透明度的承諾。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 3,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Show HN: 3,700 AI UGC reactions for TikTok and Instagram to promote your app",
+              "url": "https://www.ugcreactionvideos.com/",
+              "tldr": "這篇文章介紹全新的 UGC 反應影片庫，提供 3,711 支由 60 位創作者拍攝的無文字短片，售價 79 美元，旨在協助 App 行銷人員迅速製作 TikTok 和 Instagram 的 Hook 影片。",
+              "points": [
+                "採用一次性買斷制（79 美元），可下載 3,711 支高畫質 9:16 垂直 MP4 短片，涵蓋 14 種情緒反應與 60 位創作者。",
+                "短片皆無字幕且含商業授權，支援 CapCut 和 Premiere 等剪輯工具，亦可透過 REST API 與 MCP server 進行檢索與下載。",
+                "相較於聘請 UGC 創作者或使用 Runway、Sora 等 AI 影片工具，此檔案庫提供低成本（單支約 0.02 美元）且穩定的 Hook 測試方案。"
+              ],
+              "why": "它解決了短影音行銷需要頻繁測試廣告 Hook 的痛點，以極低成本提供真人面部反應素材，避開 AI 影片生成的不確定性與傳統拍攝的高昂費用。",
+              "meta": {
+                "source": "HN Show",
+                "score": 5,
+                "comments": 0,
+                "readingTime": 9,
+                "hnUrl": "https://news.ycombinator.com/item?id=50776387",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+              "url": "https://offlaneai.com/",
+              "tldr": "OfflaneAI 提供 50 款免費網頁工具，其中 18 款透過 WebGPU 於瀏覽器端執行 AI 模型，無需上傳檔案即可離線使用。",
+              "points": [
+                "包含圖片、語音、影片與文件處理等 50 款工具，其中 18 款整合 Whisper 與 Qwen 等 AI 模型。",
+                "利用 WebGPU 或 WebAssembly 直接於瀏覽器執行運算，首次下載模型後即可離線運作。",
+                "所有資料與檔案皆在本地裝置處理，完全不需要將檔案上傳至第三方伺服器。"
+              ],
+              "why": "這展現了透過 WebGPU 讓 AI 模型在瀏覽器端完全本地化與離線執行的潛力，有效兼顧隱私與便利性。",
+              "meta": {
+                "source": "HN Show",
+                "score": 34,
+                "comments": 18,
+                "readingTime": 4,
+                "hnUrl": "https://news.ycombinator.com/item?id=50766754",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+              "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+              "tldr": "Anthropic 公布其預訓練損失曲線，同時業界迎來 Qwen4-35B-A3B 等多款新模型與基礎設施進展。",
+              "points": [
+                "Anthropic 跟隨 OpenAI 公布預訓練損失曲線，但強調後訓練與演算法對模型能力的影響更大。",
+                "阿里巴巴開源 Qwen4-35B-A3B，具備原生多模態 MoE 架構與高效能、低成本優勢。",
+                "MiniMax、Google 與 Amazon 等廠商也陸續推出 M4、Gemini 4 Neon 及 Ergo 1.0 等新模型與服務。"
+              ],
+              "why": "各大 AI 實驗室陸續公開預訓練曲線與關鍵指標，對理解模型進展與法規制定具備重要參考價值。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 8,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-05",
       "title": "🗞️ AI 每日摘要 · 2026-12-05",
