@@ -1,6 +1,208 @@
 {
-  "generatedAt": "2026-12-07T02:56:04",
+  "generatedAt": "2026-12-08T07:56:43",
   "days": [
+    {
+      "date": "2026-12-08",
+      "title": "🗞️ AI 每日摘要 · 2026-12-08",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+              "url": "https://cohere.com/blog/transcribe-2",
+              "tldr": "Cohere 推出開放權重語音識別模型 Transcribe 2 與 Transcribe 2 Nano，具備高精確度與多語言能力，並能妥善處理雜訊、口音與語種切換。",
+              "points": [
+                "Transcribe 2 (2B) 與 Transcribe 2 Nano (450M) 採用 Apache 2.0 開放權重授權釋出。",
+                "模型在多語種、遠場雜訊、長音訊、口音及語種切換（code-switching）等真實環境測試中表現優異，性能超越 OpenAI Whisper large-v3 等競爭對手。",
+                "支援詞級時間戳記、自動語言偵測，以及可切換逐字（verbatim）或乾淨（clean）文字的轉錄模式。"
+              ],
+              "why": "為企業與開發者提供兼具高效能與高精確度的開源 ASR 模型，大幅提升真實環境下的語音轉錄品質並降低部署門檻。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 200,
+                "comments": 73,
+                "readingTime": 9,
+                "hnUrl": "https://news.ycombinator.com/item?id=50799662",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+              "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+              "tldr": "Nvidia 於 2019 年收購 Mellanox 時與中國簽署非公開協議，使 InfiniBand 網路技術避開美國管制，幫助 DeepSeek 等中國 AI 實驗室繞過晶片出口限制。",
+              "points": [
+                "Nvidia 在 2019 年收購 Mellanox 時與中國達成非公開條款，確保中國能繼續存取其 InfiniBand 網路技術。",
+                "DeepSeek 利用 InfiniBand 網路配置彌補了 H800 晶片的頻寬限制，成功以低成本訓練出 DeepSeek V3。",
+                "除了 Mellanox 協議，中國實驗室還透過東南亞資料中心遠端存取或非法轉運取得 Nvidia GB200 等高級晶片。"
+              ],
+              "why": "這揭示了美國晶片出口管制的重大漏洞，說明科技巨頭過去與中國的協議如何影響全球 AI 競爭格局。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+              "tldr": "OpenAI、Nvidia、Microsoft 與 Notion 宣布合作支援「Interoperable Context」標準，致力於串聯跨平台的 AI agent。",
+              "points": [
+                "OpenAI、Nvidia、Microsoft 和 Notion 承諾採用並推動「Interoperable Context」標準，實現跨平台 AI agent 的連接。",
+                "該標準允許不同 AI agent 共享 skills、plugins 與指令，讓使用者和企業導入新 agent 時無需重新教導。",
+                "參與企業將採用現有的互通性標準（如 Model Context Protocol、AGENTS.md 等），並將隨著 AI 演進共同開發新標準。"
+              ],
+              "why": "建立跨平台的 AI agent 互通標準，能給予使用者更多選擇，並省去企業與個人重複教導 Agent 的時間與成本。",
+              "meta": {
+                "source": "The Verge",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+              "url": "https://huggingface.co/papers/2612.05699",
+              "tldr": "本研究提出 VLM-VLA 系統性框架，證實視覺語言模型（VLM）的能力會轉移至視覺語言動作（VLA）模型，且 VLM 評估成績可預測機器人操控表現。",
+              "points": [
+                "研究團隊提出包含 VLM-VLA-Bench 與 VLM-VLA-Analysis 的 VLM-VLA 評估與分析框架。",
+                "實驗發現具備更強操控相關能力的 VLM，轉換為 VLA 後擁有更高的閉環操控成功率。",
+                "透過 activation patching 干預分析，證實 VLM 預訓練能力在適應後仍會持續影響 VLA 的動作預測。",
+                "VLM 與 VLA 中敏感通道的位置關係，可透過簡單的線性映射部分捕獲。"
+              ],
+              "why": "這項研究提供了 VLM 能力轉移至 VLA 的實證，讓研究人員能藉由 VLM 評估基準預測下游機器人操控表現。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 21,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
+              "url": "https://huggingface.co/papers/2612.04855",
+              "tldr": "BLIP-3D 是一款完全開源的統一 3D 生成模型，能從文字、單圖或多視圖生成具備 PBR 材質的 3D 資產。",
+              "points": [
+                "整合文字、單圖與多視圖生成，結合 Qwen3-VL 與 DINOv3 特徵兼顧幾何精細度與材質表現。",
+                "釋出包含 BLIP3D-Real 和 BLIP3D-Synthetic 在內超過 110 萬個全新的 3D 訓練數據資產。",
+                "全面開源模型權重、訓練資料管道、基準測試、GitHub 程式碼與 Demo。"
+              ],
+              "why": "BLIP-3D 透過完整開源模型權重、訓練方法與大規模數據集，大幅降低了多模態 PBR 3D 資產生成的研究門檻。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 15,
+                "comments": null,
+                "readingTime": 3,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Cohere updates its open source transcription model, launches a nano version",
+              "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+              "tldr": "加拿大 AI 公司 Cohere 推出全新開源轉錄模型 Transcribe 2 及可在消費級裝置運行的 Nano 版本，具備更低的字詞錯誤率與多項新功能。",
+              "points": [
+                "Transcribe 2 為 20 億參數模型，降低了 WER 並新增詞級時間戳、自動語言偵測與乾淨模式。",
+                "推出僅 4.5 億參數的 Nano 版本，可直接在個人消費級設備上運行。",
+                "Cohere 宣稱 Transcribe 2 是 HuggingFace 的 OpenASR 排行榜上排名最高的開源模型，超越 ElevenLabs 的 Scribe v3 等閉源模型。",
+                "模型經過強化訓練，能有效處理背景噪音、遠場語音及回音。"
+              ],
+              "why": "隨著開源語音轉錄模型競爭力提升，開發者在應用整合時獲得更多選擇，並能更佳掌控成本、效能與用戶音訊資料的處理。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: Multiplayer AI: Agents that sits in channels and get operated by team",
+              "url": "https://theoma.ai",
+              "tldr": "Theoma 推出多人協作 AI 工作區，讓 AI Agent 進駐團隊頻道與成員共事，並在執行實質動作前交由人工確認。",
+              "points": [
+                "AI Agent 可進駐頻道並記憶討論內容，自動處理與回覆相關任務",
+                "具備嚴格授權機制，任何對外操作（發送郵件、發布等）皆需人工核准",
+                "整合 Gmail、GitHub 等工具，並可透過 MCP 導入 Claude 或 Devin 等第三方 Agent",
+                "使用者離線後 Agent 仍能在雲端按排程持續運作與回應"
+              ],
+              "why": "它突破傳統一對一 AI 對話框的限制，讓團隊與多個 AI Agent 能在同一工作區即時協作且安全可控。",
+              "meta": {
+                "source": "HN Show",
+                "score": 5,
+                "comments": 2,
+                "readingTime": 9,
+                "hnUrl": "https://news.ycombinator.com/item?id=50798431",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+              "url": "https://latent.space/p/how_to_build_a_factory_for_one_patient_fred_parietti_multiply_labs/",
+              "tldr": "Multiply Labs 創辦人 Fred Parietti 展示如何利用機器人打造專為單一患者量身定制的細胞治療工廠，並探討其經濟效益與設計原則。",
+              "points": [
+                "個人化細胞治療因無法分散技術人員成本，使單一患者必須承擔全部生產費用。",
+                "Multiply Labs 的機器人採用雙臂、升降與輪子設計，而非無階梯環境中不必要的 legs。",
+                "比起讓科學家用 joystick 重複示範千次，Fred Parietti 更看好讓機器人透過影片學習操作。"
+              ],
+              "why": "利用機器人自動化生產能突破製藥業瓶頸，降低單一患者個人化細胞療法的龐大成本。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-07",
       "title": "🗞️ AI 每日摘要 · 2026-12-07",
