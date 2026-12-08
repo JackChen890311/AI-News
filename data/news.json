@@ -1,6 +1,204 @@
 {
-  "generatedAt": "2026-12-08T07:56:43",
+  "generatedAt": "2026-12-09T05:59:22",
   "days": [
+    {
+      "date": "2026-12-09",
+      "title": "🗞️ AI 每日摘要 · 2026-12-09",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+              "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+              "tldr": "本文介紹 hiblick 發表於 LessWrong 的文章，探討 Donald Knuth 關於「Claude and The Art of Computer Programming」的演講。",
+              "points": [
+                "文章由作者 hiblick 於 2026 年 12 月 4 日發表於 LessWrong 平台。",
+                "內容圍繞 Donald Knuth 題為「Claude and The Art of Computer Programming」的演講。"
+              ],
+              "why": "該文章記錄了 Donald Knuth 對於 AI 模型 Claude 與其知名著作《The Art of Computer Programming》相關議題的看法。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 528,
+                "comments": 390,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50809071",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "Scaling a coordinated response to critical vulnerabilities",
+              "url": "https://openai.com/index/vulnerability-response-with-ai",
+              "tldr": "OpenAI 利用 Codex 與 Daybreak 模型協助研究人員與業者加速漏洞分析、評估影響範圍並開發暫時防護，提升資安協調效率。",
+              "points": [
+                "Searchlight Cyber 利用 Codex 與 Daybreak 發現 .NET 的 NemesIIS 漏洞，影響 Exchange 與 SharePoint。",
+                "OpenAI 透過 Codex 分析二進位檔並測試臨時防護，為 Microsoft 釋出修補程式前爭取防禦時間。",
+                "OpenAI 擴大 Daybreak 模型存取權並推動 Patch the Planet 計畫，協助開源維護者與廠商快速應對漏洞。"
+              ],
+              "why": "隨著 AI 加速漏洞發現，防禦者需利用相同的 AI 能力縮短發現漏洞到落實修補的時間，以確保整體網路安全。",
+              "meta": {
+                "source": "OpenAI",
+                "score": null,
+                "comments": null,
+                "readingTime": 4,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "Nano Banana 3 brings precise creative control to your images",
+              "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+              "tldr": "Nano Banana 3 推出，帶來更精準的圖像創作與編輯控制，支援圖層拆分、即時可編輯文字與高一致性編輯。",
+              "points": [
+                "支援物件獨立分離與圖像拆圖層功能，可精準控制顏色、字體與背景透明度",
+                "具備多輪編輯與主題一致性，並可輸出高畫質及動態適應的場景特效",
+                "內建 SynthID 浮水印與 C2PA 標籤，已整合至 Adobe、Figma Weave 與 Unreal Engine 等平台"
+              ],
+              "why": "它將傳統 AI 圖像生成推進至精準的圖層化編輯工作流，大幅提升專業設計與創作者的生產力。",
+              "meta": {
+                "source": "Google DeepMind",
+                "score": null,
+                "comments": null,
+                "readingTime": 5,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+              "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+              "tldr": "Anthropic 宣布禁止所有使用者利用 Claude 研究常見加密標準的漏洞，包含 Cyber Verification Program 的安全專家也在限制之列。",
+              "points": [
+                "新限制適用於 Mythos 5.2、Opus 5.5 和 Fable 5.2 模型，旨在防止攻擊現行加密演算法、後量子替代方案或安全通訊協定。",
+                "此政策源於 Anthropic 與 OpenAI 近期利用 AI 發現廣泛使用的橢圓曲線密碼學（elliptic curve cryptography）漏洞，引發聯邦機構警告與關切。",
+                "新防護措施可能會誤攔截部分與密碼學重疊的正常數學研究，Anthropic 表示將持續改進以減少誤判。"
+              ],
+              "why": "這凸顯了先進 AI 模型可能被武器化以破壞國家級加密防禦的風險，促使科技巨頭與政府緊急加強 AI 安全邊界。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+              "tldr": "Anthropic 更新使用政策，禁止使用 Claude 進行可能破解現行與後量子密碼學的新網路安全研究。",
+              "points": [
+                "防護措施適用於 Claude Opus 5.5、Fable 5.2 及 Mythos 5.2，防止使用者研究破解標準加密演算法與安全通訊協定。",
+                "OpenAI 與 Anthropic 未公開的 AI 模型近期皆已發現現行密碼系統存在漏洞，但表示對公眾尚無立即威脅。",
+                "新政策仍允許於應用程式中新增加密功能或尋找密碼學程式碼漏洞，Anthropic 將根據回饋持續優化規範。"
+              ],
+              "why": "密碼學是網際網路安全的基石，隨著 AI 模型能力提升並發現加密漏洞，防範 AI 被用於破解加密對維護全球網路安全至關重要。",
+              "meta": {
+                "source": "The Verge",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Local LLM development is here?",
+              "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+              "tldr": "作者實測本地 LLM 模型 Qwen4 與 GPT 在開發任務中的表現，提出結合兩者優勢可降低 80% Token 費用的混合工作流。",
+              "points": [
+                "在規劃階段，Qwen4 生成速度快於 GPT 且品質相當，但略微忽略了部分安全性考量。",
+                "在實作階段，GPT 較擅長補足未明確列出的需求空白，所需的修正次數與總耗時皆低於 Qwen4。",
+                "作者建議採用 GPT 負責規劃、Qwen4 負責實作的策略，可以在確保開發品質的同時大幅節省成本。"
+              ],
+              "why": "這證明了開發者能利用本地 LLM 減少對高價雲端 AI 的依賴，在兼顧數據隱私的同時有效應對未來 Token 價格上漲的挑戰。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 162,
+                "comments": 195,
+                "readingTime": 5,
+                "hnUrl": "https://news.ycombinator.com/item?id=50806994",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
+              "url": "https://github.com/1broseidon/hotline",
+              "tldr": "Hotline 是一款開源且可自託管的 AI 工具，能讓使用者透過電腦或手機與多個本地端 AI Agent（如 Claude Code 與 Codex）進行文字、語音或畫面的協同合作。",
+              "points": [
+                "支援整合 Claude Code、Codex 等多元模型與 Agent，讓多個 AI 助手在同一空間內協同分工與溝通。",
+                "提供獨立容器化的 Linux 桌面環境，讓 AI 助手能自主操作瀏覽器、螢幕與 Shell 命令列。",
+                "採用全本地端自託管架構，資料與對話紀錄均儲存在個人裝置，並支援手機 App 遠端操控。"
+              ],
+              "why": "它突破了單一 AI 聊天介面的限制，實現多 Agent 團隊協作與跨裝置隱私自託管，為程式開發提供更高彈性與安全性。",
+              "meta": {
+                "source": "HN Show",
+                "score": 5,
+                "comments": 4,
+                "readingTime": 2,
+                "hnUrl": "https://news.ycombinator.com/item?id=50813415",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+              "url": "https://latent.space/p/apify/",
+              "tldr": "本文專訪 Apify 執行長 Jan Čurn，探討 AI Agent 商業模式的現狀、Agent 如何自主支付 API 與工具費用，以及 Apify 平台的經營經驗。",
+              "points": [
+                "Apify 在十月發放給創作者的金額突破 200 萬美元，年成長達四倍，顯示 Agent 工具需求大增。",
+                "探討 AI Agent 的自主支付機制，包括使用錢包、x402 與 Machine Payments Protocol 處理動態 API 計費。",
+                "討論 Apify 作為工具雙邊市場的角色，並結合 MCP（Model Context Protocol）為 Agent 構建生態系。"
+              ],
+              "why": "這展現了 AI Agent 自主經濟（Agentic Commerce）與機器支付的興起，預示著未來 API 工具市場與軟體商業模式的重大轉變。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-08",
       "title": "🗞️ AI 每日摘要 · 2026-12-08",
