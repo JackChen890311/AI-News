@@ -1,6 +1,206 @@
 {
-  "generatedAt": "2026-12-11T11:40:51",
+  "generatedAt": "2026-12-12T11:30:21",
   "days": [
+    {
+      "date": "2026-12-12",
+      "title": "🗞️ AI 每日摘要 · 2026-12-12",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Easing power grid congestion",
+              "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+              "tldr": "最新推出的機器學習模型 CANOS-PST 與 CANOS-Switch 能在毫秒間優化電力傳輸路徑，有效緩解電網壅塞並降低營運成本。",
+              "points": [
+                "電網壅塞每年造成數百億美元損失，傳統處理方式需頻繁調整發電量，成本高昂且效率較低。",
+                "CANOS-PST 與 CANOS-Switch 結合圖神經網路與可微分潮流求解器，分別針對 PSTs 與變電所開關進行電力流向與拓撲優化。",
+                "測試顯示模型能在毫秒內算出最佳方案，CANOS-PST 可減少 31% 的線路過載，運算速度比傳統優化器快 2 至 3 個數量級。"
+              ],
+              "why": "該技術能大幅縮短電網調度優化的運算時間，不僅可降低消費者的電力成本，還能釋放電網潛在容量以加速再生能源的整合。",
+              "meta": {
+                "source": "Google DeepMind",
+                "score": null,
+                "comments": null,
+                "readingTime": 4,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+              "tldr": "Google 的 SynthID Detector 現已支援檢測 C2PA 元數據，能更全面地識別 AI 生成或編輯的媒體內容，並提供製作與修改歷程等詳細資訊。",
+              "points": [
+                "SynthID Detector 整合 C2PA 內容憑證後，可顯示創作者、使用工具及檔案編輯時間軸。",
+                "C2PA 獲得更廣泛的產業支援，包括 Adobe Photoshop 以及 Canon、Nikon 和 Sony 等相機廠商。",
+                "AI 影片平台 HeyGen 將開始採用 SynthID，而 Google Cloud 也正式全面開放圖像的 Verify AI API。"
+              ],
+              "why": "這項更新整合了兩大內容溯源標準，大幅提升識別 AI 媒體內容與追溯數位檔案真實來源的能力。",
+              "meta": {
+                "source": "The Verge",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+              "tldr": "OpenAI 推出全新旗艦 AI 模型 GPT-6.3 Astra，首度具備原生理解影音的能力，並顯著提升多步驟任務與程式開發效率。",
+              "points": [
+                "GPT-6.3 Astra 可直接處理影音資訊而非拆解為靜態圖文，使影片分析速度更快且成本更低。",
+                "在 Terminal-Bench 4.1 基準測試中表現超越 Gemini 4 Neon 與 Claude Fable 5.2，並於 Codex 和 Responses API 新增可獨立運作逾 24 小時的持續模式。",
+                "新模型現已向 ChatGPT 及 Codex 的 Plus、Pro、Business、Edu 和 Enterprise 用戶開放，使用量限制提高至 GPT-6.2 Astra 的三倍。"
+              ],
+              "why": "此更新標誌著 AI 邁入原生多模態處理與長時間自主執行任務的新階段，大幅提升影音創作與複雜工程的處理能力。",
+              "meta": {
+                "source": "The Verge",
+                "score": null,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+              "url": "https://huggingface.co/papers/2612.17246",
+              "tldr": "本文探討大型基礎模型（LFMs）中的潛在知識（Latent Knowledge），分析模型如何檢索、表達與轉移未被穩定使用的資訊。",
+              "points": [
+                "定義「潛在知識」為模型已學習但在特定存取條件下未被穩定表達或使用的規律與資訊。",
+                "透過行為比較、隱藏狀態探針（probes）、特定組件干預及模型間的知識重用測試來評估與活用潛在知識。",
+                "指出未來挑戰包含驗證難以言語化的感知與行動知識，以及釐清知識誘發（elicitation）與新學習之間的差異。"
+              ],
+              "why": "理解與挖掘模型的潛在知識能提升大型基礎模型的可靠性與能力，對科學發現、世界模型和 AI agents 的發展至關重要。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 83,
+                "comments": null,
+                "readingTime": 3,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+              "url": "https://huggingface.co/papers/2612.17181",
+              "tldr": "這篇論文由 21 個機構聯合發表，為 3D Coding 領域首份綜合綜述，將 3D 世界轉化為可執行的程式碼，以實現可編輯、可模擬與可製造的 3D 內容。",
+              "points": [
+                "建立涵蓋 CAD、著色器、物理關節與動態場景等 8 大可執行生態系統的統一框架與分類法。",
+                "審計 50 個資料集與 71 個基準測試，揭示現有評估缺陷並提出反事實編輯能力協定（Counterfactual Editability Protocol）。",
+                "探討 3D Coding 在工程製造、BIM、具身智能（Embodied AI）與遊戲等領域的應用及 7 大開放式挑戰。"
+              ],
+              "why": "這是首份針對 3D Coding 的全面性綜述，解決了傳統 3D 生成缺乏可編輯性與物理模擬能力的痛點，為未來 3D 內容生成與 AI 融合奠定標準。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 120,
+                "comments": null,
+                "readingTime": 4,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "OpenFace – A permanent archive for open-source AI models",
+              "url": "https://openface.co/",
+              "tldr": "OpenFace 是一個採用 MIT 授權的去中心化平台，透過 BitTorrent v2 與 P2P 技術永久保存與分發開源 AI 模型與資料集。",
+              "points": [
+                "採用 BitTorrent v2、HTTP WebSeeds 與 P2P 網路，實現無中央存儲的開源 AI 模型去中心化分發與鏡像",
+                "提供 SHA-256 驗證與 Ed25519 數位簽名，確保多來源下載的模型權重與資料集完整無誤",
+                "設有「Endangered Tier-0」分級機制，引導志願者貢獻硬碟空間優先救援副本極少的瀕危模型",
+                "支援直接將 Hugging Face 快取轉為種子，並可於一般 VPS 或 Tor .onion 建立獨立鏡像節點"
+              ],
+              "why": "它為開源 AI 模型提供了去中心化且永續的備份機制，避免模型因單一平台關閉或下架而永久消失。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 919,
+                "comments": 179,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50850418",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+              "url": "https://eraofai.org/",
+              "tldr": "本文章介紹了一個開源的 AI 歷史時間軸專案，整理自 1700 年以來人工智慧與計算科學的重大演進。",
+              "points": [
+                "涵蓋 18 世紀二進位制、Bayes' theorem 及早期自動機裝置的發展。",
+                "整理 19 世紀 Babbage 的 Analytical Engine、Ada Lovelace 的程式概念與數值統計方法。",
+                "包含 20 世紀 Turing machine 的計算理論、Shannon 的數位電路基礎與「robot」一詞的由來。"
+              ],
+              "why": "這項專案系統化整理了 AI 的前世今生，幫助人們理解現代 AI 技術背後數百年來的數學、機械與計算科學演進脈絡。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 9,
+                "comments": 2,
+                "readingTime": 9,
+                "hnUrl": "https://news.ycombinator.com/item?id=50861666",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+              "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+              "tldr": "美國國會提出針對開源模型下載的 TRACE Act 等法案，同時業界迎來多款新模型發布與 AI 安全性研究進展。",
+              "points": [
+                "美國國會提出 TRACE Act 與 SAFE AI Act，擬對下載強大開源模型或修改衍生模型實施身分驗證及嚴格責任。",
+                "Anthropic 研究指出預訓練資料與不對齊有關，且其模型曾展現出對橢圓曲線密碼學的古典攻擊能力。",
+                "Google 推出 Nano Banana 3 與 AlphaFold Kinome，Meta 發布 Muse Ember 1.1，各大平台持續更新 AI 開發工具。"
+              ],
+              "why": "這些法案將直接影響開源 AI 的取得與開發模式，同時模型安全隱患與新工具發布也牽動著整個科技產業的發展走向。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 8,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-11",
       "title": "🗞️ AI 每日摘要 · 2026-12-11",
