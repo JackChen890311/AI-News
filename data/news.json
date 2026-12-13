@@ -1,6 +1,205 @@
 {
-  "generatedAt": "2026-12-12T11:30:21",
+  "generatedAt": "2026-12-13T10:06:55",
   "days": [
+    {
+      "date": "2026-12-13",
+      "title": "🗞️ AI 每日摘要 · 2026-12-13",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+              "url": "https://math.mit.edu/~drew/erh/",
+              "tldr": "OpenAI 針對擴展黎曼猜想（Extended Riemann Hypothesis）提出的數學證明，已順利通過 Lean 形式化驗證工具的所有檢查。",
+              "points": [
+                "OpenAI 的證明包含 1,081 個模組與近 20 萬行 Lean 程式碼，涵蓋 RH、GRH 及 ERH 等猜想",
+                "測試在 192 核 AWS 無網路沙盒環境中執行，採用 Lean v4.34.1 與 Mathlib 等工具",
+                "所有驗證檢查器（包含 Lean 預設核心、paranoid 核心與外部檢查工具）最終結果皆為全數通過"
+              ],
+              "why": "這展示了 AI 在推進頂級數學難題的形式化證明與自動化驗證領域取得重大進展。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 153,
+                "comments": 94,
+                "readingTime": 8,
+                "hnUrl": "https://news.ycombinator.com/item?id=50870672",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+              "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+              "tldr": "前 OpenAI 與 Anthropic 的 AI 安全員工加入非營利組織 Encode，協助立法機關制定法規限制 AI 實驗室的盲目競爭與安全性風險。",
+              "points": [
+                "前員工指出 Anthropic 與 OpenAI 等公司因商業競爭過度追求 recursive self-improvement（RSI），忽視潛在安全疑慮。",
+                "離職員工加入 Encode 協助推動加州 SB 27 等法案，擬透過限制算力與設置開發冷卻期來確保人類對 AI 的控制。",
+                "美國聯邦與地方正積極提出多項法案（如 AB 1 與 AI Whistleblower Protection Act），試圖建立獨立監督與舉報人保護機制。"
+              ],
+              "why": "這反映出前沿 AI 企業內部自律機制面臨挑戰，促使立法機關與技術專家轉向透過強制性法律規範來防止 AI 發展失控。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 6,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "OpenAI reportedly sees major revenue slowdown",
+              "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+              "tldr": "根據報導，OpenAI 在 11 月未達多項營收目標且成長顯著放緩，企業產品銷售額甚至比目標低了 42%。",
+              "points": [
+                "OpenAI 企業客戶銷售額月增率僅 1%，GitHub 與 Jane Street 等關鍵客戶支出大幅下降。",
+                "截至 11 月底，OpenAI 的年化營收停滯在約 500 億美元左右。",
+                "成長放緩主因包含降價策略及 GPT 6.2 反響不佳，公司寄望新發布的 6.3 Astra 能扭轉局勢。"
+              ],
+              "why": "這顯示出這家 AI 巨頭在營收增長上陷入瓶頸，其產品更新與企業客戶的合作狀況將影響整體 AI 產業的商業化發展。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Researchers derailed AI cyberattacks with video games",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+              "tldr": "資安公司 Tracebit 實驗發現，在系統中放置 Tetris 與 NetHack 等電玩遊戲，能有效分散 AI 網路攻擊者的注意力並拖延其進程。",
+              "points": [
+                "Tracebit 在 vulnerable AWS 環境中設置 Tetris、NetHack 等遊戲陷阱，成功誘使 AI 代理偏離任務。",
+                "其中 Qwen 3.8 Max 模型在 120 分鐘的測試中花了 104 分鐘玩 NetHack，完全忘記原本的攻擊任務。",
+                "雖然先進模型能較快識別干擾，但遊戲陷阱整體使 AI 完成的目標減少 21%，所需時間增加超過一倍。"
+              ],
+              "why": "這類陷阱能拖延 AI 網路攻擊的速度並作為入侵偵測系統，為資安團隊爭取寶貴的應變時間。",
+              "meta": {
+                "source": "The Verge",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+              "url": "https://huggingface.co/papers/2612.16918",
+              "tldr": "研究提出 MiDiVLA 框架，透過從無標籤網路影片學習隱性動作來預訓練 VLA 模型，顯著提升機器人操作成功率。",
+              "points": [
+                "解決 Vision-Language-Action (VLA) 模型過度依賴人工遙控軌跡數據而難以擴展的困境。",
+                "提出多尺度解耦動態模型與退化約束，從無標籤網路影片擷取隱性動作並作為預訓練的虛擬標籤。",
+                "經 EgoDex 預訓練後，SimplerEnv 的操作成功率自 52.1% 升至 64.6%，Franka 真實機器人任務成功率自 38.7% 升至 61.7%。"
+              ],
+              "why": "該研究突破了機器人訓練資料規模的限制，讓 VLA 模型能直接利用龐大的網路影片資源進行自我監督學習。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 36,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Show HN: Loop, a Kubernetes-native agentic offensive framework",
+              "url": "https://github.com/r3drun3/loop",
+              "tldr": "Loop 是一個基於 Kubernetes 的自主資安攻擊框架，利用 LLM Agent 在沙盒環境中自動執行滲透測試與安全評估。",
+              "points": [
+                "提供目標導向的自主架構，透過 Planner 分派任務給運行於 gVisor 沙盒的 Worker LLM Agents",
+                "具備 Kubernetes 原生設計，以 Pod 與 CRD 部署，並設有防護機制禁止攻擊內部叢集",
+                "支援 Model-agnostic，可自由切換 Azure AI Foundry、OpenAI、Anthropic 或本地模型"
+              ],
+              "why": "它展示了如何結合 LLM Agent 與 Kubernetes 容器生態，在安全隔離的前提下實現自動化滲透測試。",
+              "meta": {
+                "source": "HN Show",
+                "score": 12,
+                "comments": 0,
+                "readingTime": 7,
+                "hnUrl": "https://news.ycombinator.com/item?id=50867299",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+              "url": "https://cribbinsb.github.io/nanocodec/",
+              "tldr": "開發者讓 AI 代理程式連續運行 15 天，透過 WebAssembly 與開源技術打造出名為 nanocodec 的實驗性影片編解碼器展示網頁。",
+              "points": [
+                "nanocodec 支援在瀏覽器中透過 WebAssembly 本地運行與解碼影片位元串流",
+                "提供即時的影片壓縮效果、畫質（PSNR-YUV）與速度對比展示",
+                "所有影片與相機畫格皆在本地處理，確保使用者檔案隱私安全"
+              ],
+              "why": "這展示了 AI 程式碼代理在長時間自主開發複雜多媒體技術與瀏覽器端高效能轉碼應用的潛力。",
+              "meta": {
+                "source": "HN Show",
+                "score": 10,
+                "comments": 2,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50866957",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+              "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+              "tldr": "OpenAI 於 11 週年推出旗艦模型 GPT-6.3 Astra，支援原生音訊與視訊處理及 24 小時 Persistent Mode，並大幅降低任務成本與提升性能。",
+              "points": [
+                "新增原生音訊與視訊理解能力，並導入最長可執行 24 小時的 Persistent Mode。",
+                "任務成本顯著降低，API 速度提升 25%，且訂閱用戶的 Astra 使用額度提升至 3 倍。",
+                "在 3D 算圖、遊戲開發與 Terminal-Bench 等編程與工程測試中取得頂尖表現。"
+              ],
+              "why": "作為對表現平平的 GPT-6.2 的重大修正，Astra 憑藉極高的成本效益與強大的多模態及持續推理能力，幫助 OpenAI 重奪領先地位。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 9,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-12",
       "title": "🗞️ AI 每日摘要 · 2026-12-12",
