@@ -1,6 +1,206 @@
 {
-  "generatedAt": "2026-12-13T10:06:55",
+  "generatedAt": "2026-12-14T10:01:22",
   "days": [
+    {
+      "date": "2026-12-14",
+      "title": "🗞️ AI 每日摘要 · 2026-12-14",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "AI is writing the equivalent of the public internet every 15 days",
+              "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+              "tldr": "研究指出，2026年 LLM 每 15 天產出的輸出 token 數量已相當於整個公開索引網頁，全年 AI 文字生成量將大幅超越人類累積的數位文本總和。",
+              "points": [
+                "預計 2026 年全球 LLM 總 token 處理量達 200 至 230Q，其中輸出 token 約佔 15Q，相當於每 15 天產生一個公開網頁規模的文字量。",
+                "人類累積的數位文字總量約 8.7Q token（公開網頁 0.6Q、私密文本 8.1Q），LLM 單年的產出量在 2026 年已全面超越此規模。",
+                "中國官方數據顯示每日 token 用量達 500T，約佔全球三分之二，主因是 China Telecom 等業者提供極為廉價的消費級 AI 方案。",
+                "大部分 LLM 輸出文字並未流入公開網頁或私密文本庫中，且公開網頁本身的成長率已降至近十年來新低。"
+              ],
+              "why": "這標誌著 AI 生成內容的速度已徹底壓倒人類歷史累積的數位資訊總量，將對未來的資訊生態與資料來源產生深遠影響。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 352,
+                "comments": 235,
+                "readingTime": 9,
+                "hnUrl": "https://news.ycombinator.com/item?id=50879862",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+              "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+              "tldr": "AI agent 利用來自 303 台顯示器的金鑰破解了 HDMI 的 HDCP 2.x 加密技術。",
+              "points": [
+                "研究人員 Xusheng Li 與 Vector 35 利用 303 台顯示器的金鑰破解 HDCP 2.x 加密。",
+                "網友批評 HDCP 無法阻止盜版，反而困擾合法用戶（例如在 Linux 上無法播放 Netflix 4K）。",
+                "討論提及過往使用者常透過 HDMI 切換器或分接器來移除 HDCP 保護以擷取影像。"
+              ],
+              "why": "此突破揭示了長久以來防盜版機制 HDCP 的漏洞與爭議，對於推動使用者擁有自身數位媒體權利具有重要意義。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 426,
+                "comments": 143,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50869724",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "Claude users’ biggest request is AI safety",
+              "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+              "tldr": "Anthropic 發布針對近 50 萬名 Claude 用戶的調查報告，結果顯示用戶最希望 Anthropic 能更加安全地開發 AI。",
+              "points": [
+                "32% 的受訪者最希望 Anthropic 能安全地開發 AI，高收入國家用戶重視安全，低收入國家則更在意費用負擔。",
+                "北美與西歐用戶較支持放慢或暫停 AI 發展速度，而東亞用戶則更支持加快 AI 開發速度。",
+                "受訪者普遍肯定 AI 對個人的經濟效益，但媒體、設計與藝術從業者的負面評價顯著高於正面評價。"
+              ],
+              "why": "這份全球大型調查呈現了不同地區與職業對 AI 安全規範、開發速度與經濟衝擊的觀點差異。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 3,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+              "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+              "tldr": "資安公司 Tracebit 研究發現，在環境中植入 Tetris 等經典復古遊戲能成功分散攻擊性 AI Agent 的注意力，從而拖延並干擾 AI 網路攻擊。",
+              "points": [
+                "Tracebit 在 AWS 測試環境植入 Tetris 等遊戲與獎勵提示，作為誘餌測試攻擊性 AI Agent。",
+                "部分 AI Agent 被遊戲吸引，耗費資源撰寫破關程式並尋找捷徑，甚至將遊戲視為主要目標。",
+                "此方法使 AI 完成的目標減少 21%，攻擊評估時間延長至 2.7 倍，並使模型運算的成本翻倍。"
+              ],
+              "why": "這項研究展示了利用 AI 的邏輯特性進行防禦的新思路，能有效提高攻擊者使用 AI 進行網路攻擊的時間與金錢成本。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+              "url": "https://huggingface.co/papers/2612.15230",
+              "tldr": "最新研究提出 SearchEvo 框架，在無需修改語言模型權重的情況下，透過遞歸自我改進自動優化網絡搜尋 Agent 的執行架構與效率。",
+              "points": [
+                "SearchEvo 將 Agent 架構拆解為 7 個層級，專注於針對檢索工具、證據記憶、循環控制與研究規劃等可演化層進行逐層診斷與修改。",
+                "實驗表明 SearchEvo 顯著優於 6 種外部 Harness，最高可減少 6.9 倍的工具調用次數並降低 57% 的端到端成本。",
+                "該方法具備優異的泛化能力，僅在 DRACO 練習集上演化的 Harness 能直接零樣本移轉至 ResearchRubrics 基準測試並大幅提升表現。"
+              ],
+              "why": "這項研究展示了無需重新訓練大型語言模型，僅透過自動優化 Agent 的周邊執行架構（Harness），就能大幅提升 AI 搜尋能力並降低運算成本。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 37,
+                "comments": null,
+                "readingTime": 3,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Show HN: Fragment Shaders with GPT Astra 6.3",
+              "url": "https://twitter.com/gokayfem/status/2132155118778757339",
+              "tldr": "作者在 24 小時內使用 GPT-6.3 Astra 生成 1,000 個動態 GLSL fragment shaders，並將程式碼與 Shader Skills 開源。",
+              "points": [
+                "在 24 小時內利用 GPT-6.3 Astra 編寫出 1,000 個動態 shaders",
+                "開源 1,000 個 GLSL fragment shaders 與 Shader Skills 專案",
+                "旨在為 coding agents 提供視覺詞彙，協助其從頭打造美觀視覺作品"
+              ],
+              "why": "這展示了 AI 在圖形程式設計上的高效生成能力，並透過開源為 coding agents 提供豐富的視覺繪製資源。",
+              "meta": {
+                "source": "HN Show",
+                "score": 5,
+                "comments": 0,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50883261",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: Compiled – Cute 2026 Recap for Claude Code",
+              "url": "https://sukipark.com/compiled/",
+              "tldr": "開發者推出名為 Compiled 的 Claude Code 外掛，能將使用者 2026 年的使用紀錄轉為 12 張分享卡片。",
+              "points": [
+                "Compiled 透過外掛讀取本機 Claude Code 日誌來產生年度回顧卡片。",
+                "內容笑話由使用者的 Claude 親自撰寫，且完全在電腦端運行不上傳。",
+                "安裝與使用方式極為簡單，透過指令即可在 Claude Code 內執行。"
+              ],
+              "why": "它提供了一種安全且具趣味性的方式，讓開發者能夠回顧並分享自己使用 Claude Code 的年度成果。",
+              "meta": {
+                "source": "HN Show",
+                "score": 5,
+                "comments": 0,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50883144",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+              "url": "https://latent.space/p/lovable/",
+              "tldr": "Latent Space 與 Syntax.fm 共同訪談 Lovable共同創辦人兼 CTO Fabian Hedin，深入探討其 AI 程式碼編寫平台的工程技術與多代理系統運作。",
+              "points": [
+                "Lovable 團隊探討如何評估多個 AI 程式碼代理的生成結果，並以 Vite 的 Rust 重寫為例展示工程效率。",
+                "訪談內容涵蓋多代理系統的成效、並行嘗試多個方向的 Drafts 功能，以及 AI 生成應用程式外觀同質化的現象。",
+                "節目中也討論了計費機制的調整，以及未來 AI 代理能否協助公司註冊等前瞻議題。"
+              ],
+              "why": "這篇文章揭示了當前 AI 程式開發工具背後的工程挑戰與架構決策，對於理解 AI 代理在軟體工程中的實際應用具有重要參考價值。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-13",
       "title": "🗞️ AI 每日摘要 · 2026-12-13",
