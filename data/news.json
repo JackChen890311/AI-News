@@ -1,6 +1,207 @@
 {
-  "generatedAt": "2026-12-15T15:48:03",
+  "generatedAt": "2026-12-16T00:17:47",
   "days": [
+    {
+      "date": "2026-12-16",
+      "title": "🗞️ AI 每日摘要 · 2026-12-16",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Gemini Agent",
+              "url": "https://gemini.google/overview/agent/",
+              "tldr": "Meet the new Gemini agent Personal, proactive, and powerful.",
+              "points": [
+                "Now in one continuous conversation.",
+                "Talk it out, and watch Gemini get to work Talk things through, show what you see with your camera or screen, and hand off tasks in the back…",
+                "Free on mobile in 70+ languages and dialects."
+              ],
+              "why": null,
+              "meta": {
+                "source": "Hacker News",
+                "score": 598,
+                "comments": 296,
+                "readingTime": 3,
+                "hnUrl": "https://news.ycombinator.com/item?id=50893169",
+                "summarized": false,
+                "summaryMode": "extractive"
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+              "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+              "tldr": "Ash-Droid 模型成功透過模擬訓練，在 8 GB Jetson 邊緣裝置上直接驅動真實機器手臂完成複雜任務。",
+              "points": [
+                "Ash-Droid 擁有 1.51B 參數，比原本的模型小 58%，可在 Jetson Orin Nano Super 上順暢運行。",
+                "任務資料完全來自 MuJoCo 模擬器與 NVIDIA Cosmos 擬真渲染，無須人工實際操作示範。",
+                "模型能自主完成將筆放入馬克杯、將零食遞給人類等精細動作。"
+              ],
+              "why": "這證明了透過模擬訓練與輕量化模型，邊緣裝置就能獨立驅動機器手臂執行任務，大幅降低機器人技術的門檻。",
+              "meta": {
+                "source": "Hugging Face",
+                "score": null,
+                "comments": null,
+                "readingTime": 5,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+              "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+              "tldr": "本文介紹了 RAD-TFM 框架，透過自適應合成資料生成來找出 Tabular Foundation Models 的模型盲點並進行針對性訓練，顯著提升模型在各領域的預測效能。",
+              "points": [
+                "RAD-TFM 利用對抗性分佈調整與分佈強健最佳化（DRO），針對模型表現有改善空間的任務進行針對性訓練。",
+                "僅需不到原本預training資料量 0.1% 的合成資料，就能在 normalized AUC 上提升高達 10.8 個百分點。",
+                "該方法已成功驗證於 TabPFN V2、TabICL V2 及 NVIDIA 的 Kumo 等多種架構，能有效適應醫療、金融與工程等不同領域。"
+              ],
+              "why": "這項研究展示了透過刻意設計學習資料而非單純增加資料量，能有效打造更強大、可靠且具備領域專精能力的 Tabular Foundation Models。",
+              "meta": {
+                "source": "Hugging Face",
+                "score": null,
+                "comments": null,
+                "readingTime": 8,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+              "url": "https://twitter.com/paulg/status/2132515722815316160",
+              "tldr": "AI 將把注意力轉向人文與社會科學領域的論文，這可能帶來新的挑戰與變革。",
+              "points": [
+                "過去人文社科論文受保護的主因是無人閱讀，但這種情況即將改變。",
+                "審查人文社科論文可能更加困難，因為缺乏明確可驗證的事實數據。"
+              ],
+              "why": "這預示著 AI 的應用將從自然科學擴展到人文社科領域，可能根本改變學術研究的生態與審查方式。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 275,
+                "comments": 434,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50894420",
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+              "url": "https://huggingface.co/papers/2612.21728",
+              "tldr": "AuxGeoWAM 透過輔助幾何擴散 Transformer 提供真實 3D 點雲監督，顯著提升機器人操作任務的成功率且不增加推論負擔。",
+              "points": [
+                "結合視覺預測與動作生成的 World action models 容易因幾何誤差導致抓取失敗。",
+                "AuxGeoWAM 引入輔助幾何分支以真實深度圖的 XYZ 點雲監督骨幹網路。",
+                "推論時可移除輔助分支，維持原有輸入架構且不需額外幾何觀測。",
+                "在 LIBERO、RoboTwin 2.0 及真實世界測試中皆大幅超越現有基準模型。"
+              ],
+              "why": "這項研究解決了機器人操作中常見的 3D 空間定位誤差問題，並在不增加部署難度的情況下大幅提升抓取成功率。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 42,
+                "comments": null,
+                "readingTime": 3,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Show HN: CV Maker – a local-first job search app that works with Claude (MCP)",
+              "url": "https://github.com/Tibab222/cvMaker",
+              "tldr": "CV Maker 是一款開源且強調隱私的本地端求職管理應用程式，並整合了 Claude 與 MCP 技術來協助製作履歷。",
+              "points": [
+                "資料 100% 存放在本機，支援離線職缺匹配與履歷量身打造",
+                "提供看板追蹤求職進度、瀏覽器擴充功能與面試準備工具",
+                "整合 Claude 桌面版與 Claude Code（透過 MCP），可直接在應用程式中草擬履歷與查詢求職狀況"
+              ],
+              "why": "它結合了當紅的 AI 技術（Claude/MCP）與嚴格的隱私保護（本地端運作），為求職者提供了一個免費且開源的現代化管理工具。",
+              "meta": {
+                "source": "HN Show",
+                "score": 5,
+                "comments": 0,
+                "readingTime": 2,
+                "hnUrl": "https://news.ycombinator.com/item?id=50905802",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: Orquesta-mesh – mesh as code for Claude Code, Codex and your own agents",
+              "url": "https://github.com/Getorquesta/orquesta-mesh",
+              "tldr": "Claude Code, Codex, Gemini CLI and your own agents, working on one codebase as a team: who may ask whom, written in a file, with the state and the git diff travelling with every r…",
+              "points": [
+                "Multi-agent frameworks orchestrate agents inside one process, one program, one model vendor.",
+                "Real teams don't look like that any more: one person drives Claude Code, another Codex, a CI job runs Gemini CLI, and a CrewAI crew writes…",
+                "They all touch the same repository and none of them can talk to the others."
+              ],
+              "why": null,
+              "meta": {
+                "source": "HN Show",
+                "score": 5,
+                "comments": 0,
+                "readingTime": 7,
+                "hnUrl": "https://news.ycombinator.com/item?id=50899580",
+                "summarized": false,
+                "summaryMode": "extractive"
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+              "url": "https://latent.space/p/decision-models-security/",
+              "tldr": "這篇文章比較了 Gemini、Jev 與 Clef 三款 AI 決策模型在代理工具呼叫防護（Agent Guardrails）中的表現、成本與速度。",
+              "points": [
+                "Gemini 整體表現最佳，在困難測試與基準測試中領先，但隱藏攻擊文字時較容易過度阻擋。",
+                "Jev 速度最快且成本最低，但預設閾值下容易漏掉攻擊，且重複呼叫時機率會浮動。",
+                "Clef 表現可媲美 Gemini，但成本高出 2.5 倍，在公開基準測試中相對落後。"
+              ],
+              "why": "這項研究幫助開發者在選擇 AI 代理的安全防護模型時，能根據效能、成本與準確度做出最佳決策。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 9,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-15",
       "title": "🗞️ AI 每日摘要 · 2026-12-15",
