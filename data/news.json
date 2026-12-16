@@ -1,6 +1,206 @@
 {
-  "generatedAt": "2026-12-16T00:17:47",
+  "generatedAt": "2026-12-17T04:00:42",
   "days": [
+    {
+      "date": "2026-12-17",
+      "title": "🗞️ AI 每日摘要 · 2026-12-17",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Advancing frontier cyber defense with Gemini Titanium",
+              "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+              "tldr": "Google 推出專為資安防禦打造的前沿 AI 模型 Gemini Titanium，具備頂尖漏洞發現與修復能力，並透過 Fairwind Beacon 計畫開放給合格夥伴。",
+              "points": [
+                "Gemini Titanium 涵蓋漏洞發現、滲透測試、自動補丁修復、逆向工程與 AI 紅隊演練等七大核心資安防禦能力。",
+                "在實戰測試中，Titanium 協助 Chrome 團隊發現 140 個未知漏洞，並在 48 小時測試中協助外部研究人員找出逾 100 個 Zero-day 漏洞。",
+                "Google 推出全新 Fairwind Beacon 計畫層級，以嚴格審查機制開放 Titanium 給關鍵基礎設施營運商與專業資安團隊。"
+              ],
+              "why": "面對攻擊者開始利用 AI Agent 自動化發攻攻擊，該模型能賦予防禦方更強大的主動調查與自動修復能力，重塑網絡防禦體系。",
+              "meta": {
+                "source": "Google DeepMind",
+                "score": null,
+                "comments": null,
+                "readingTime": 7,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+              "url": "https://huggingface.co/papers/2612.22951",
+              "tldr": "研究人員提出 JiT-World 框架，透過結合寫程式 Agent 與串流影片模型，以 2D/3D 方框為中介，實現隨使用者移動即時生成且具持久性的互動虛擬世界。",
+              "points": [
+                "採用 3D/2D 方框（boxes）作為 Coding Agent 與影片模型的中介介面，大幅降低生成延遲與 Token 成本。",
+                "由 Agent 負責物件與 NPC 的空間位置及行為邏輯，影片模型則負責呈現細緻幾何、外觀與流暢動作。",
+                "免去昂貴的 3D 網格標註資料，可直接利用真實影片進行訓練，支援即時擴展與視線外世界動態。"
+              ],
+              "why": "該研究提出結合程式 Agent 與影片生成模型的新架構，為 AGI 時代打造即時生成與無限擴展的全新遊戲與互動世界奠定基礎。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 60,
+                "comments": null,
+                "readingTime": 4,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+              "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+              "tldr": "Google 在與 FTC 達成 10 億美元和解後，宣佈將允許 K-12 學校管理員與家長為兒童關閉 Google Search 中的 AI 功能。",
+              "points": [
+                "Google 同意支付創紀錄的 10 億美元和解金，解決 FTC 指控其違反 COPPA 並未經家長同意向 13 歲以下用戶推廣 Gemini AI 的爭議。",
+                "K-12 學校與家長未來可選擇移除 AI Overviews、AI Mode 與 Google Lens 等 AI 功能的 Google Search 版本。",
+                "Google 此前曾宣稱 AI 與 Search 深度整合而無法單獨關閉，但在多方施壓與和解協議後改變了政策。"
+              ],
+              "why": "這是 COPPA 史上金額最大的和解案，顯示監管機構對科技巨頭將 AI 技術應用於兒童及隱私保護上的極高重視。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "360°-JEPA: Latent Prediction Is All You Need",
+              "url": "https://huggingface.co/papers/2612.22573",
+              "tldr": "360°-JEPA 透過潛在預測機制，在不增加推理成本的前提下，讓預訓練視覺編碼器機能適應 360 度全景圖的幾何與語義特徵。",
+              "points": [
+                "採用潛在預測（Latent Prediction）目標，僅需約 1.5 GPU-hours 訓練，完全不增加部署推論負擔。",
+                "實驗證明預測旋轉影格中已可見的射線（Ray）能有效抑制投影造成的特徵漂移，顯著增強傾斜抗性。",
+                "方法具備高度通用與擴充性，改善了 15/16 種預訓練 Backbone，並同時釋出 360RepBench 與 PanoEnhance-10K。"
+              ],
+              "why": "這項研究以極低計算成本解決了平面視覺基礎模型處理 360 度全景圖時因扭曲導致效能嚴重退化的難題。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 218,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "AI undermines decades of research on effective problem solving",
+              "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+              "tldr": "本文指出當前 AI 產業過度專注於自動化與解答已知問題，忽視了數十年來研究強調的「發現問題」與人機協作的重要性。",
+              "points": [
+                "跨領域研究顯示，解決問題最難的部分在於「發現與定義問題」，以及問題與解答空間的共同演化，而非單純產出解答。",
+                "當前 AI 模型多被設計為處理確定任務的自動化代理（delegation agents），忽視了協助探索未知目標的協作代理（collaboration agents）。",
+                "專家呼籲 AI 發展不應僅追求自動化，應結合 human 與 AI 的優勢，探索更多元的發展路徑與價值。"
+              ],
+              "why": "這揭示了現行 AI 發展路線過度偏重自動化可能導致優化錯誤目標，提醒產業應重視人機協作與問題定義的核心價值。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 172,
+                "comments": 77,
+                "readingTime": 7,
+                "hnUrl": "https://news.ycombinator.com/item?id=50921804",
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Opensky – Open-source alternative to OpenAI Skydive",
+              "url": "https://github.com/saadkamal/opensky",
+              "tldr": "Opensky 是一款跨平台的開源 AI 桌面代理軟體，作為 OpenAI Skydive 的免費替代方案，支援以語音或文字控制系統，並可離線或連結 ChatGPT 運行。",
+              "points": [
+                "支援 macOS、Windows 與 Linux，可用語音或文字執行點擊、滾動與開啟應用程式等桌面操作。",
+                "可靈活選擇連結 ChatGPT、Gemini Live，或透過 Ollama 與 Whisper 實現完全離線運作。",
+                "採用 MIT 授權免費開源，內建基本指令無需帳號與 API key 即可直接在地端執行。"
+              ],
+              "why": "Opensky 為桌面 AI 自動化提供了免費、開源且具備隱私保護的跨平台替代方案，降低了使用 AI 代理技術的門檻。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 280,
+                "comments": 80,
+                "readingTime": 10,
+                "hnUrl": "https://news.ycombinator.com/item?id=50920909",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: Media Search – Offline semantic search for Android (EmbeddingGemma 2)",
+              "url": "https://github.com/sohamw03/media-search",
+              "tldr": "Media Search 是一款 Android 離線語意搜尋 App，利用 EmbeddingGemma 2 模型在裝置端對本機照片、影片、音訊與文件進行多模態檢索。",
+              "points": [
+                "支援自然語言文字、語音、圖片與即時相機等多模態輸入，可搜尋照片、影片關鍵影格、音訊片段及各式文件。",
+                "採用 EmbeddingGemma 2 (740M) 模型與 LiteRT-LM，除初次從 HuggingFace 下載模型外，所有索引與搜尋皆完全離線運作。",
+                "提供彈性的資料夾與索引管理機制，關閉資料夾會自動將向量暫存在 SQLite 側車資料庫中，開啟時可免重新計算直接恢復。",
+                "採用 Material 3 Expressive UI，支援背景索引進度顯示與 Android 16 的 Live Updates 功能。"
+              ],
+              "why": "這項專案展現了在行動裝置端完全離線運行高維度多模態語意搜尋的可行性，能在保護隱私的前提下大幅提升本機檔案檢索效率。",
+              "meta": {
+                "source": "HN Show",
+                "score": 5,
+                "comments": 0,
+                "readingTime": 3,
+                "hnUrl": "https://news.ycombinator.com/item?id=50923482",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+              "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+              "tldr": "本文介紹 GPT-6.3 Astra 突破性的碎紙重組能力，以及 Google、NVIDIA 與 OpenAI 等團隊在決策模型與自研晶片上的最新進展。",
+              "points": [
+                "GPT-6.3 Astra 在 20 分鐘內僅憑一次俯視掃描便重組了四份被切碎的文檔。",
+                "Google 與 NVIDIA 分別推出了 Gemini Decision 2 與 Nemotron 3.5 Decision 等高效單次通過決策模型。",
+                "OpenAI 的 GPT-6.3 Astra 在多項基準測試奪冠，同時 OpenAI 首次亮相其自研晶片 Jalapeño。"
+              ],
+              "why": "展現了 AI 在複雜視覺重構、實時決策與硬體自主化等領域的迅速突破，對自動化與 AI 晶片發展具有重要意義。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 8,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-16",
       "title": "🗞️ AI 每日摘要 · 2026-12-16",
