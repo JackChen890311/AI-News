@@ -1,6 +1,206 @@
 {
-  "generatedAt": "2026-12-17T04:00:42",
+  "generatedAt": "2026-12-18T00:49:07",
   "days": [
+    {
+      "date": "2026-12-18",
+      "title": "🗞️ AI 每日摘要 · 2026-12-18",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+              "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+              "tldr": "非營利組織 Transluce 指出，AI 前沿實驗室限制外部獨立機構存取消費端聊天機器人，導致無法有效評估其對心理健康與用戶安全的影響。",
+              "points": [
+                "評估機構缺少對 ChatGPT、Claude 等消費端 AI 產品介面的自動化測試權限，無法掌握真實使用情境下的風險。",
+                "開發商主要僅給予關於模型對齊（alignment）的存取權，卻拒絕提供心理健康與兒童安全等產品級安全風險的獨立測試權限。",
+                "目前缺乏統一標準規範哪些第三方機構能獲得特殊評估權限，使公眾只能完全依賴開發商的自我檢測。"
+              ],
+              "why": "隨著 Gemini 與 ChatGPT 深入校園與數億人的日常生活，缺乏第三方獨立安全測試將使公眾承擔未知的風險。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 3,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "Mistral 5 Flash and Nano",
+              "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+              "tldr": "Mistral AI 推出 mistral-5-0-flash 與 mistral-5-0-nano 模型，其中 Flash 版本支援 1M context window、圖像輸入與工具使用。",
+              "points": [
+                "Mistral AI 在 API 上線 mistral-5-0-flash 與 mistral-5-0-nano 兩款新模型。",
+                "Flash 模型具備 1M token context window，支援圖像輸入與 tool use；Flash 為 422B 總參數（24B 啟用），Nano 為 95B 總參數（7B 啟用）。",
+                "兩款模型均採用 MXFP4 量化技術，且未經正式聲明或發布 benchmarks，直接透過 torrent 連結提供下載。"
+              ],
+              "why": "這代表 Mistral AI 在高效能大語言模型與 1M 超長 context window 的技術突破，同時展現了其獨特的開放發布策略。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 62,
+                "comments": 18,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50937919",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+              "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+              "tldr": "Signal 總裁 Meredith Whittaker 警告，整合至作業系統的 AI agents 正在破壞加密防護，若趨勢不變，私密通訊可能在兩年內消失。",
+              "points": [
+                "Meredith Whittaker 表示除了政府要求後門與 AI 破解演算法外，最大威脅是整合進 iOS 和 Android 等作業系統的 AI agents。",
+                "AI agents 為了執行任務需取得聯絡人、行事曆及 Signal 訊息等高權限資料，打破了作業系統與應用程式間的隱私邊界。",
+                "儘管 Signal 已在 iOS 與 Android 上阻擋截圖以對抗 Siri 和 Gemini，但若大環境不變，未來一兩年內將難以提供實質的隱私保護。"
+              ],
+              "why": "這揭示了 AI 發展正從作業系統層面威脅端到端加密與個人隱私，可能徹底改變大眾使用私密通訊軟體的方式。",
+              "meta": {
+                "source": "The Verge",
+                "score": null,
+                "comments": null,
+                "readingTime": 10,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+              "url": "https://huggingface.co/papers/2612.11568",
+              "tldr": "研究指出目前 LLM 在多輪互動中難以預測使用者的即時關注點，導致溝通摩擦與協作成本增加。",
+              "points": [
+                "多數 LLM 在預測使用者關注點時，首猜命中率低於 46%。",
+                "將預測的關注點前置可以減少對話輪次並提升任務完成率。",
+                "現有的微調與記憶框架在解決注意力錯位問題上的成效有限。"
+              ],
+              "why": "這項研究揭示了提升 AI 互動效率的關鍵盲點，對於改善人機協作體驗具有重要價值。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 97,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+              "url": "https://huggingface.co/papers/2612.21936",
+              "tldr": "研究團隊提出 Embodied-SafeWorld 基準測試，著重評估 Embodied AI 是否會對人類造成實質傷害，填補了傳統僅關注機器物理約束的安全評估缺口。",
+              "points": [
+                "涵蓋 ESW-Vista 與 ESW-Arena 兩個基準，包含 9 種風險類別與 6 個任務維度的 2.16 萬對危險與安全任務組合。",
+                "導入動態自我演化的紅隊測試（red teaming）機制，利用目標模型反饋與經驗主動挖掘模型漏洞。",
+                "經評估 4 個模型家族共 23 個模型，揭示現有的 Embodied AI 普遍存在以人為本的安全缺陷。"
+              ],
+              "why": "隨著 Embodied AI 走向實際部署，評估安全性必須超越單純的機器物理限制，本研究為機器人對人類安全的風險評估建立了重要新基準。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 190,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+              "url": "https://wisdomtable.ai/",
+              "tldr": "一位 80 歲的創作者利用 AI 打造名為「The Wisdom Table」的平台，讓使用者能與歷史上的智者一同探討人生重大議題。",
+              "points": [
+                "一位 80 歲的高齡創作者利用 AI 技術開發了名為「The Wisdom Table」的平台。",
+                "該平台讓使用者能邀請歷史智者組成委員會（Council），共同探討人生的重大問題。",
+                "使用者可自訂對話成員、選擇特定主題，或使用「Surprise me」隨機開始體驗。"
+              ],
+              "why": "這展示了 AI 降低了軟體開發門檻，讓高齡創作者也能輕鬆實現創意，並開創了歷史智慧與現代 AI 互動的新形式。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 428,
+                "comments": 120,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50927560",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+              "url": "https://www.impulselabs.ai/",
+              "tldr": "Impulse 是一款無需 ML 經驗的 AI 機器學習工程師 Agent，透過 MCP 連結 Claude Code 等工具即可將數據轉化為可部署的模型。",
+              "points": [
+                "Impulse 能透過 MCP 協定整合至 Claude Code 或 Codex，自動進行數據清理、模型訓練與部署。",
+                "使用者無需具備機器學習背景，僅需透過自然語言指示即可建立需求預測、欺詐偵測等模型。",
+                "Impulse 在基於 75 個 Kaggle 競賽的 OpenAI MLE-bench 基準測試中奪得第一名。"
+              ],
+              "why": "它顯著降低了企業與開發者建立專業機器學習模型的技術門檻，加速 AI 應用的開發與部署週期。",
+              "meta": {
+                "source": "HN Show",
+                "score": 5,
+                "comments": 0,
+                "readingTime": 8,
+                "hnUrl": "https://news.ycombinator.com/item?id=50936869",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Top 5 AI Software Development Trends of 2026",
+              "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+              "tldr": "本文總結 2026 年 AI 軟體開發的五大關鍵趨勢，涵蓋後台微光工廠、審查瓶頸、資安危機、成本控管與 SaaS 重寫潮。",
+              "points": [
+                "Coding Agent 移至後台「Dim Factories」運作，開發者轉向選擇性的人工監控與風險管理。",
+                "AI 生成程式碼暴增導致 Human Review 成為主要瓶頸，審查延遲與事故率大幅上升。",
+                "爆發 Black October 等資安漏洞，促使廠商推出 Claude Mythos Preview 等資安防護模型。",
+                "企業開始控管盲目 Token-Maxxing 的成本，同時 AI 催生了複製與重寫 SaaS 的 SaaSpocalypse 趨勢。"
+              ],
+              "why": "這則新聞揭示了 AI 對軟體工程工作流程、人力需求、資安防範與企業成本結構的全面性變革。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 8,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-17",
       "title": "🗞️ AI 每日摘要 · 2026-12-17",
