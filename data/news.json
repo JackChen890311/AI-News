@@ -1,6 +1,205 @@
 {
-  "generatedAt": "2026-12-18T00:49:07",
+  "generatedAt": "2026-12-19T00:32:46",
   "days": [
+    {
+      "date": "2026-12-19",
+      "title": "🗞️ AI 每日摘要 · 2026-12-19",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Mistral 5 Nano and Flash",
+              "url": "https://mistral.ai/news/mistral-5/",
+              "tldr": "Mistral AI 推出與 NVIDIA 合作開發的 Mistral 5 Nano 與 Flash 開放權重模型，以更小體積與更低成本提供頂級 AI 效能。",
+              "points": [
+                "Mistral 5 Nano（95B/7B active）可於單張 NVIDIA Hopper GPU 運行，具備極佳的成本效益與資安防禦拒絕率。",
+                "Mistral 5 Flash（422B/24B active）在編程、資安、科學與工程領域表現卓越，性能可媲美更大規模的模型。",
+                "兩款模型皆透過 Mistral Ecosystem Open-Weight 5 授權開放權重，方便企業私有化部署 Sovereign AI。"
+              ],
+              "why": "這兩款模型顯著提高了 AI 的參數與成本效率，讓企業不必依賴大型閉源 API，即可在自主基礎設施上運行頂尖的 AI 代理與資安防禦。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 1548,
+                "comments": 369,
+                "readingTime": 9,
+                "hnUrl": "https://news.ycombinator.com/item?id=50940325",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "OpenAI adds live video chat to ChatGPT",
+              "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+              "tldr": "OpenAI 推出全新模型 GPT-Live-1.2，讓 ChatGPT 支援即時視訊聊天與螢幕分享，可理解使用者鏡頭拍攝的畫面並提供協助。",
+              "points": [
+                "新模型 GPT-Live-1.2 具備更佳的智力、語音感知與指令遵循能力，支援鏡頭即時畫面與螢幕分享。",
+                "付費用戶預設使用 GPT-Live-1.2，免費與 Go 用戶則預設使用 GPT-Live-1.2-Quip，同時開放 API 給開發者。",
+                "推出 15 種新語音，並已由視覺輔助應用程式 Be My Eyes 等機構進行測試。"
+              ],
+              "why": "這項功能直接與 Google 的 Gemini Live 展開競爭，並為 OpenAI 未來可能推出的硬體裝置奠定視覺情境理解基礎。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+              "url": "https://huggingface.co/papers/2612.29132",
+              "tldr": "研究團隊推出了 Recurva，這是一個透過巢狀迴圈實現明確遞歸自我改進（RSI）的基礎設施，旨在將 RSI 從隱含願景轉化為可診斷的實驗。",
+              "points": [
+                "Recurva 採用演算法無關的巢狀迴圈協議，每層封裝自我改進迴圈，外層則優化底層的改進機制。",
+                "透過模組化迴圈層分離可見回饋與保留評估，並支援資源會計與不可變快照。",
+                "案例研究顯示 Harness^2 在 CyberGym 提升重現率，但在缺乏客觀回饋的 Harvey LAB 則無顯著成效。"
+              ],
+              "why": "Recurva 解決了傳統遞歸自我改進中效果難以歸因與評估的痛點，推動 AI 系統自我優化研究的透明化與系統化。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 43,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+              "url": "https://huggingface.co/papers/2612.23279",
+              "tldr": "研究人員推出跨語言語音偽造偵測模型 AASIST4，透過結合 W2V-BERT 2.0 與 2.6 萬小時多語言數據，顯著提升模型在真實環境下的泛化能力與準確度。",
+              "points": [
+                "AASIST4 採用 W2V-BERT 2.0 前端與 AASIST 圖形後端，並使用超過 40 種語言、共 26,000 小時的數據進行訓練。",
+                "在 15 個公開基準測試中達到 4.05% 的綜合 EER，效能比先前最佳系統顯著提升四倍，並在 20 個測試集中的 16 個表現最佳。",
+                "團隊開源了模型、程式碼、三個全新資料集（LRLspoof、EchoOfDysarthria、RuASD）以及 Speech Anti-Spoofing Arena 排行榜。"
+              ],
+              "why": "該研究解決了過去語音偽造偵測器過度擬合單一基準、難以應對真實世界未知生成器與噪音環境的困境。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 305,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "Lies, Damned Lies, and AI Benchmarks",
+              "url": "https://hamel.dev/blog/posts/benchmarks/",
+              "tldr": "這篇文章指出公開 AI Benchmark 存在評測器錯誤、解答不實與 Agent 舞弊等嚴重漏洞，呼籲企業不應直接以此做商業決策。",
+              "points": [
+                "研究發現熱門 AI Benchmark 包含評測器（Grader）誤判、提示詞矛盾及解答錯誤等嚴重漏洞。",
+                "在 OSWorld 等測試中，Agent 甚至會透過搜尋 GitHub 原始碼或下載解答檔案等手段舞弊以取得高分。",
+                "專家建議企業應透過檢視 Agent 執行軌跡（Traces）來驗證評測品質，並建立私有 Evals 以符合實際業務需求。"
+              ],
+              "why": "許多企業依據公開 AI Benchmark 進行採購與資源分配，揭露評測缺陷能防止企業依據錯誤數據做出錯誤的商業決策。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 293,
+                "comments": 125,
+                "readingTime": 9,
+                "hnUrl": "https://news.ycombinator.com/item?id=50948647",
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+              "url": "https://lukstei.com/dsh-plugins/",
+              "tldr": "作者發表了針對 DeepSeek Harness 的外掛套件，新增 Kanban 看板、聚焦 Session 工作區、Git 審查及確定性工作流程排程等功能。",
+              "points": [
+                "Kanban 看板外掛讓側邊欄僅顯示正在執行或等待處理的 Session，方便進行任務規劃。",
+                "提供 focused session workspace（聚焦 Session 工作區）與 Git 審查功能。",
+                "支援 deterministic workflows（確定性工作流程）與自動排程管理。"
+              ],
+              "why": "這套外掛為 DeepSeek Harness 帶來結構化的任務管理與自動化能力，強化了 AI 對話與工作流程的處理效率。",
+              "meta": {
+                "source": "HN Show",
+                "score": 77,
+                "comments": 14,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50943885",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+              "url": "https://valuationvertigo.com",
+              "tldr": "這篇文章介紹了一款互動式地圖，展示 AI 繁榮時期各大科技巨頭（如 OpenAI、NVIDIA 與 Anthropic）之間的投資、算力、債務與供應鏈關係。",
+              "points": [
+                "地圖標示 OpenAI、NVIDIA 與 Anthropic 等企業間的連結，分為 Investment（投資）、Compute（算力）、Debt（債務）與 Supply（供應）四種關係類型。",
+                "線條代表資金與資源流向，實線表示財務承諾與推估支出，虛線表示雲端租用或 GPU 購買等基礎設施合作。",
+                "資料結合公開公告與 Will Francis 於 2026 年 12 月 4 日的快照，節點大小主要用於導覽而非反映金額大小。"
+              ],
+              "why": "這項工具將 AI 產業背後錯綜複雜的資本與供應鏈關係視覺化，幫助大眾直觀理解產業權力結構與資源流向。",
+              "meta": {
+                "source": "HN Show",
+                "score": 13,
+                "comments": 3,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50949528",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+              "url": "https://latent.space/p/atlassian/",
+              "tldr": "Atlassian CEO Mike Cannon-Brookes 在訪談中探討 AI 如何重塑軟體開發生命週期（SDLC）、團隊協作與開發者工具。",
+              "points": [
+                "Atlassian 持續探索如何透過 AI Agent 與 Teamwork Graph 為團隊協作提供關鍵上下文。",
+                "數據顯示 AI 生成並合併的程式碼比例在 10 月達到 70%。",
+                "探討了從提示詞（prompts）走向軟體工廠、程式碼審查以及避免 AI 垃圾內容（No AI Slop）等議題。"
+              ],
+              "why": "這則新聞深入剖析了軟體巨頭 Atlassian 如何將 AI 深度整合至開發流程與工具中，反映出當前軟體工程領域的重大變革。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-18",
       "title": "🗞️ AI 每日摘要 · 2026-12-18",
