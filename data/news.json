@@ -1,6 +1,207 @@
 {
-  "generatedAt": "2026-12-19T00:32:46",
+  "generatedAt": "2026-12-20T09:23:43",
   "days": [
+    {
+      "date": "2026-12-20",
+      "title": "🗞️ AI 每日摘要 · 2026-12-20",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+              "url": "https://github.com/the-shop/mitnc",
+              "tldr": "開發者推出 MITNC-1.0 授權條款，允許大眾自由使用與修改軟體，但明確排除 Anthropic 及其 AI 模型與爬蟲使用。",
+              "points": [
+                "MITNC-1.0 提供類似 MIT 的許可條款，允許所有人自由修改與發布，但明確剝奪 Anthropic 及其模型與爬蟲的所有權利。",
+                "該條款起源於 Anthropic 宣佈將限制大眾進行 LLM 預訓練研究，促使開發者拒絕向限制公共研發的機構無償提供資源。",
+                "由於 OSI 規定授權不得限制特定個人或組織，MITNC-1.0 屬於 Source-available 授權而非傳統 Open Source 軟體。",
+                "文章同時提供 package.json、Cargo.toml、pyproject.toml 與 robots.txt 等設定範例，協助開發者套用該授權。"
+              ],
+              "why": "這顯示出開發者社群對 Anthropic 限制大眾 AI 研發能力的反彈，並透過修改軟體授權阻止特定 AI 廠商免費獲取開源資源。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 1653,
+                "comments": 404,
+                "readingTime": 2,
+                "hnUrl": "https://news.ycombinator.com/item?id=50966598",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+              "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+              "tldr": "FAA 吹哨者指出，急促導入的 AI 工具 SMART 系統讓空中交通管制員感到困惑與挫折，並增加了飛行風險。",
+              "points": [
+                "FAA 空中交通管制員 Michael Rejent 向國會提交吹哨者檢舉，指控 AI 工具 SMART 系統的導入過於急促。",
+                "SMART 系統的建議多次與當地專家的建議矛盾，造成現場人員困惑、增加額外工作並提高飛行風險。",
+                "FAA 管理員 Bryan Bedford 曾推動讓 AI 承擔部分高海拔飛機監管等空中交通管制職責。"
+              ],
+              "why": "這則新聞凸顯了在航空管制等關鍵安全領域中，過急導入 AI 技術可能帶來的運作風險與人員反彈。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "The year AI got better, and the backlash got worse",
+              "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+              "tldr": "《The Verge》資深 AI 記者 Hayden Field 在《Decoder》節目中回顧 2026 年 AI 發展，探討模型能力提升、公眾反彈加劇與媒體報導原則。",
+              "points": [
+                "2026 年 AI 技術從聊天機器人邁向 Agent，能力大幅提升（如 OpenAI 的 Skydive），但同時引發強烈的公眾反彈與資源爭議。",
+                "AI 企業高層與底層研究員、工程師之間的觀點落差日益擴大，許多內部員工對技術發展與潛在問題表達擔憂。",
+                "Nvidia 的 Jensen Huang 等科技高層面臨國會聽證會檢視，新一屆國會正在加強對科技產業的監管與問責。",
+                "報導 AI 的關鍵在於驗證產品實際能力、質疑市場炒作，並透過採訪第一線開發人員獲取真實資訊。"
+              ],
+              "why": "該內容揭示了 AI 技術急速突破與社會大眾反彈之間的劇烈碰撞，並剖析了監管機構與媒體該如何監督日益龐大的 AI 產業。",
+              "meta": {
+                "source": "The Verge",
+                "score": null,
+                "comments": null,
+                "readingTime": 10,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+              "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+              "tldr": "Anthropic 宣布限制其 AI 模型用於大型語言模型預訓練研究，引發外界質疑此舉是打壓競爭對手而非為了安全。",
+              "points": [
+                "Anthropic 共同創辦人 Sam McCandlish 宣布，將在下一個版本的 Opus 中封鎖關於 pretraining 的 AI 研究。",
+                "官方聲稱此舉是為了防止模型能力失控、避免出現 compute multiplier 以及防止中國等國家追趕。",
+                "社群媒體與多位業界人士強烈批評此決策，認為 Anthropic 是藉安全之名行反競爭與維持壟斷之實。"
+              ],
+              "why": "這則新聞凸顯了頂尖 AI 實驗室在推動安全防護時，與維持市場競爭及科學自由之間日益激烈的衝突與爭議。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 4,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+              "url": "https://huggingface.co/papers/2612.28817",
+              "tldr": "研究團隊推出 ARC-AGI-3D 基準測試，旨在評估 AI 代理在 3D 模擬環境中將抽象目標轉化為具體行動的能力。",
+              "points": [
+                "ARC-AGI-3D 包含 12 個場景與 48 個任務，分為 High-Level 與 Native 兩種控制軌道。",
+                "在 High-Level 評估中，表現最佳的 AI 代理成功率為 45.8%，遠低於人類的 88.1%。",
+                "AI 在處理突發狀況（emergencies）時表現極差，240 次試驗中僅成功 4 次，而人類為 192 次。"
+              ],
+              "why": "該測試揭示了當前 AI 在理解抽象指令與處理突發事件上與人類的重大差距，為具身智慧提供重要評估基準。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 82,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+              "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+              "tldr": "Manifold 推出了免費開源工具 Chicane，透過提供逼真的誘餌來拖慢並防禦 AI 驅動的自動化攻擊。",
+              "points": [
+                "Chicane 擔任反向代理伺服器，攔截請求並回傳虛構的誘餌頁面，使真實應用程式免受攻擊。",
+                "透過測試發現，啟用誘餌功能後，AI 滲透測試工具發出的有效請求數量大幅下降。",
+                "支援透過 YAML 檔設定規則，並提供觀測、陰影與驗證等模式供團隊安全地測試防禦策略。"
+              ],
+              "why": "面對日益猖獗且具破壞力的 AI 自動化攻擊，該工具提供了一種不需直接暴露真實資料即可偵測與防禦的新方法。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 65,
+                "comments": 8,
+                "readingTime": 4,
+                "hnUrl": "https://news.ycombinator.com/item?id=50967788",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: ML News – Hacker News for machine learning related content",
+              "url": "https://mlnews.fyi/",
+              "tldr": "Show HN 推出 ML News 平台，提供機器學習相關的每日論文、視覺化解析、研究人員觀點與即時評估等內容。",
+              "points": [
+                "提供包含視覺化解析、研究人員觀點、Podcast 與指南的每日 ML 論文",
+                "具備即時評估（live evals）、定價與產品發布的追蹤功能",
+                "展示即使尚未獲得投票的最新文章"
+              ],
+              "why": "它為機器學習領域的專業人士與愛好者提供了一個集中獲取最新研究、工具與即時資訊的專屬平台。",
+              "meta": {
+                "source": "HN Show",
+                "score": 33,
+                "comments": 26,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50962553",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+              "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+              "tldr": "OpenAI、Google 與 Thinking Machines 等大廠密集推出全雙工即時語音與多模態 AI 模型，同時開源社群也迎來 Meta Muse Glimmer 1.5 等重大更新。",
+              "points": [
+                "OpenAI 推出 GPT-Live-1.2，強化全雙工即時語音與視訊互動能力。",
+                "Google 發表 Gemini 4 Live、Gemini Helium 及 Gemini Live Duplex 1 等多款新模型。",
+                "Meta 釋出開源多模態模型 Muse Glimmer 1.5，在各項基準測試中有亮眼表現。"
+              ],
+              "why": "各大科技巨頭與開源社群同步推進即時全雙工多模態 AI 與高效能模型，將大幅推動 AI 在語音互動、代理協作及開發應用上的普及。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 8,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-19",
       "title": "🗞️ AI 每日摘要 · 2026-12-19",
