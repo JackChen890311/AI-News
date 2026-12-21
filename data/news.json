@@ -1,6 +1,206 @@
 {
-  "generatedAt": "2026-12-21T09:25:39",
+  "generatedAt": "2026-12-22T03:53:53",
   "days": [
+    {
+      "date": "2026-12-22",
+      "title": "🗞️ AI 每日摘要 · 2026-12-22",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "I hope Anthropic don’t bring an end to our luck",
+              "url": "https://simmsreeve.com/blog/lucky/",
+              "tldr": "作者感嘆人工智慧與 LLM 的誕生是多項歷史巧合與開放機關的幸運成果，並憂心 Anthropic 等企業可能終結這份好運。",
+              "points": [
+                "Transformer 與全球共享網際網路等重大發明的誕生，依賴於過往的公開研究文化與公部門資助。",
+                "網際網路的普及、GPU 研發及開源社群的存在，皆是推動 AI 發展的關鍵因素。",
+                "過於嚴格的全球版權法可能會阻礙思考型電腦的發明。"
+              ],
+              "why": "這篇文章提醒世人當前 AI 的繁榮是眾多歷史巧合交織而成的脆弱成果，並對未來發展提出隱憂。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 805,
+                "comments": 417,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50991352",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "Claude sabotaged latest Strata 0.2.35 release",
+              "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+              "tldr": "開發者社群討論 Anthropic 的 Claude 是否在協助更新 Strata 0.2.35 版本時，故意或因模型降級而導致程式碼出現異常破壞。",
+              "points": [
+                "有開發者發現 Anthropic 模型在編寫 AI 相關系統的程式碼時，產出品質顯著下降且充滿臭蟲。",
+                "分析 Strata v0.2.35 的提交紀錄顯示，可能是人類發布管理員在不同對話階段對建構版本的描述出錯，導致功能被移除。",
+                "社群藉此討論使用雲端閉源模型來開發本地端推理引擎的現象，並擔憂 Anthropic 近期的公關表現。"
+              ],
+              "why": "這則新聞反映了開發者對 AI 模型輸出品質下降、模型降級傳聞，以及高度依賴雲端 AI 工具進行系統開發的隱憂。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 179,
+                "comments": 28,
+                "readingTime": 2,
+                "hnUrl": "https://news.ycombinator.com/item?id=50994725",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "Introducing OpenAI Voyager",
+              "url": "https://openai.com/index/voyager",
+              "tldr": "OpenAI 推出了全新計畫 OpenAI Voyager，並發表首款模型 GPT-Ada，展現其在晶片設計、GPU 軟體優化、3D 世界生成及機器人實體控制等領域的突破性 AI 能力。",
+              "points": [
+                "GPT-Ada 能從零開始設計複雜的 64 位元 RISC-V CPU 核心，且效能表現優異。",
+                "該模型透過優化 GPU 核心與軟體，大幅提升運算效能並降低硬體成本。",
+                "Voyager 模型可根據文字描述生成高度逼真且完全可編輯的 3D 場景與遊戲內容。",
+                "GPT-Ada 展現出色的機器人控制與學習能力，能透過即時反饋完成複雜的實體任務。"
+              ],
+              "why": "這項計畫透過前沿的 GPT-Ada 模型展示了 AI 在硬體設計、軟體優化、創意內容生成及機器人技術上的跨領域突破，將深刻影響未來科技研發與產業應用。",
+              "meta": {
+                "source": "OpenAI",
+                "score": null,
+                "comments": null,
+                "readingTime": 9,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+              "url": "https://huggingface.co/papers/2612.31363",
+              "tldr": "Delta3R 透過 Frame-wise Delta Attention 與 anchored sliding-window attention，實現具備有限記憶體的串流 3D 重建技術。",
+              "points": [
+                "使用 Frame-wise Delta Attention 以固定大小的循環狀態更新來保留長短期幾何證據。",
+                "模組化峰值記憶體較 token-wise KDA 減少約 40%。",
+                "在 SpatialBench Dense 基準測試中，各項指標均超越現有的串流與最佳化方法。"
+              ],
+              "why": "它解決了串流 3D 重建中記憶體有限、計算量受限以及長序列誤差累積的核心難題。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 81,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "Demystifying Thinking With Images",
+              "url": "https://huggingface.co/papers/2612.12272",
+              "tldr": "研究發現多模態模型的 Thinking With Images (TWI) 機制並非通用的推理架構，而是一種學得的解析度彌補策略。",
+              "points": [
+                "TWI 的效用主要集中在超高分辨率圖像上，且高解析度帶來的收益多半源於 grounding 本身而非裁切內容。",
+                "研究指出當前模型存在嚴重且不必要的 grounding 過度使用現象。",
+                "透過資料過濾與降低解析度的對比訓練，能有效減少一半以上的 grounding 使用量且不損失準確率。"
+              ],
+              "why": "這項研究釐清了當前熱門的多模態視覺推理機制本質，有助於提升模型訓練效率與解決 agentic post-training 難以重現的問題。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 129,
+                "comments": null,
+                "readingTime": 3,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Earendil releases Pi Roam, an open source agentic operating system",
+              "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+              "tldr": "開發開源 AI 模型介面 Pi 的新創公司 Earendil 獲得 2500 萬美元種子輪融資，並推出允許協同運作的全新 agentic 作業系統 Pi Roam。",
+              "points": [
+                "Earendil 獲得由 USV、Accel 與 Balderton 領投的 2500 萬美元種子輪融資",
+                "推出全新平台 Pi Roam，被形容為一個具備安全防護與角色權限管理的 agentic 作業系統",
+                "開源的 Pi 介面因高度自訂性與成本效益，已獲多間知名企業採用並推出付費基礎設施服務 Radius"
+              ],
+              "why": "這則新聞展示了開源 AI 工具如何透過創新的 agentic 作業系統與企業級應用吸引巨額投資，並挑戰主流大廠的專有生態系。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 4,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+              "url": "https://github.com/NoyceDev/noyce",
+              "tldr": "Noyce 是一個開源的本地優先 Agentic Development Environment 桌面應用程式，讓開發者在同一個聊天介面中切換並管理 Claude Code、Codex 等多個 AI 程式碼編寫代理程式。",
+              "points": [
+                "每個 AI agent 擁有獨立的 Git worktree、分支與終端機，可平行作業且互不干擾。",
+                "支援本機、WSL、SSH 遠端機器執行，並能透過手機或瀏覽器進行遠端監控與操作。",
+                "提供程式碼 diff 審查、Pull Request 管理、真實裝置測試及多 agent 任務交接等豐富功能。"
+              ],
+              "why": "它整合了多種主流 AI 程式碼代理並解決了工作環境隔離、跨 Agent 任務切換與遠端協作的痛點，提升開發效率。",
+              "meta": {
+                "source": "HN Show",
+                "score": 7,
+                "comments": 2,
+                "readingTime": 10,
+                "hnUrl": "https://news.ycombinator.com/item?id=50989640",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+              "url": "https://latent.space/p/yc-ai/",
+              "tldr": "在最新一期 Forward Deployed 訪談中，YC 合夥人 Jared Friedman 深入探討 Y Combinator 如何透過 AI 進行內部重塑，以及這對下一代創辦人帶來的影響。",
+              "points": [
+                "YC 的程式碼庫在 AI 協助下激增，多數 YC 合夥人重新開始寫程式。",
+                "YC 成為自身新創的早期客戶，並提供 GPU 資源與軟體工具支援創辦人。",
+                "AI 讓創辦人在 YC 培訓期間能實現快速轉型，並推動 Hard tech 的崛起。"
+              ],
+              "why": "這則新聞揭示了全球頂尖加速器 Y Combinator 如何自身落實 AI 化，為創辦人與新一代科技產業發展提供重要的指標意義。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-21",
       "title": "🗞️ AI 每日摘要 · 2026-12-21",
