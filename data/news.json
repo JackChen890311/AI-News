@@ -1,6 +1,205 @@
 {
-  "generatedAt": "2026-12-20T09:23:43",
+  "generatedAt": "2026-12-21T09:25:39",
   "days": [
+    {
+      "date": "2026-12-21",
+      "title": "🗞️ AI 每日摘要 · 2026-12-21",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Block Anthropic traffic from your websites",
+              "url": "https://github.com/LEXUGE/robotic",
+              "tldr": "GitHub 開源專案 robotic 旨在幫助網站管理員封鎖來自 Anthropic 已知來源網路的存取流量。",
+              "points": [
+                "GitHub 專案 LEXUGE/robotic 提供阻擋 Anthropic 已知來源網路（source networks）的工具。",
+                "該專案在 GitHub 上受到關注，已獲得超過 600 個 Star 和 50 多次 Fork。"
+              ],
+              "why": "這反映出網站管理者對於管理與限制 AI 公司爬蟲抓取資料及消耗網路流量的需求增長。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 1386,
+                "comments": 599,
+                "readingTime": 2,
+                "hnUrl": "https://news.ycombinator.com/item?id=50976255",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+              "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+              "tldr": "在 AI 技術推動下，印度的占星 Apps 下載量首度超越交友 Apps，成為人工智慧深入消費者日常生活的最新應用場景。",
+              "points": [
+                "根據 Sensor Tower 數據，印度占星 Apps 下載量年增逾 100% 達 1.9 億次，首度超越下滑 15% 的交友 Apps。",
+                "AI 驅動的占星 Apps 如 Astro99 與 Reva 強勢崛起，為該領域吸引了全新用戶群，而非僅瓜分既有業者市場。",
+                "儘管交友 Apps 下載量下滑，其內購營收仍達 4,000 萬美元，遠高於主打外部 UPI 錢包按分計費的占星 Apps。",
+                "印度佔全球占星 App 下載量的 67%，使用者常利用這類工具來應對感情問題、職涯不確定性及孤獨感。"
+              ],
+              "why": "這展現了 AI 如何與在地文化相結合並開創出獨特的消費需求，同時揭示了情感與心理支持類 AI 應用的巨大潛力。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 4,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+              "tldr": "OpenAI 聲稱利用未公開的內部 AI 模型，成功解答了千禧年大獎難題（Millennium Prize problem）之一的 Birch and Swinnerton-Dyer 猜想。",
+              "points": [
+                "OpenAI 發表包含 900 頁手稿與 Lean 程式碼證明的研究，宣稱解開存在約 60 年的 Birch and Swinnerton-Dyer 猜想。",
+                "近幾個月內已有三個 Millennium Prize 問題宣稱被 AI 破解，包含 OpenAI 的 Navier-Stokes 問題與 Anthropic 破解的 Riemann hypothesis。",
+                "Clay Mathematics Institute 規定解答須經至少兩年審查，且 AI 輔助解題是否具備領取 100 萬美元獎金的資格尚不明確。",
+                "科學界對 AI 實驗室缺乏透明度、在社群平台發布研究並將驗證負擔轉嫁給學術界的做法提出批評。"
+              ],
+              "why": "這展現了前沿 AI 模型在解決極高難度數學問題上的潛力，同時對傳統科學審查機制與獎勵體系帶來巨大衝擊。",
+              "meta": {
+                "source": "The Verge",
+                "score": null,
+                "comments": null,
+                "readingTime": 3,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "FEAL: The First Exam for Agentic Laboratories",
+              "url": "https://huggingface.co/papers/2612.25628",
+              "tldr": "研究人員推出 FEAL 基準測試，用以評估 AI 代理（AI agents）自主進行科學實驗時的可靠性與安全性。",
+              "points": [
+                "FEAL 涵蓋 9 個領域的 90 種實驗家族，測試 AI 代理選擇測量、識別異常數據及安全停止的能力。",
+                "測試 12 個模型中，表現最好的 GPT-6 Astra 僅在 15/90 個任務中完全通過所有實例。",
+                "模型的失敗原因中有 50.1% 為誤判數據或證據不足，且有 6.4% 的運作紀錄出現安全違規。"
+              ],
+              "why": "隨著 AI 代理逐漸掌握實驗室設備的操作自主權，該測試能協助評估 AI 是否能在沒有人類介入下安全且準確地進行科學探索。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 54,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+              "url": "https://openai.com/index/human-oversight-of-ai-research",
+              "tldr": "OpenAI 發表研究指出，隨著研究人員大量使用 AI agent（如 Codex）進行實驗，人類對 agent 所做決策的理解與監督能力正面臨挑戰。",
+              "points": [
+                "Codex 所做的研究設計決策數量在八個月內成長了 16 倍，已從執行基礎任務擴展至影響實驗設計。",
+                "研究人員對 agent 所做決策的理解不足，對於最關鍵決策的理解度測試答對率僅 51%。",
+                "雖然 AI agent 能協助加速資訊收集與驗證，但在涉及模型部署等重大決策時，人類仍堅持保留最終審查與責任歸屬。"
+              ],
+              "why": "這項研究揭示了隨著 AI 研發自動化加速，確保人類能持續有效監督與掌握 AI agent 的決策過程對於降低 AI 失控風險至關重要。",
+              "meta": {
+                "source": "OpenAI",
+                "score": null,
+                "comments": null,
+                "readingTime": 8,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Anthropic's developer backlash has officially broken a GitHub record",
+              "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+              "tldr": "Anthropic 近期引發開發者強烈反彈，相關事件已正式打破 GitHub 紀錄。",
+              "points": [
+                "Anthropic 面臨來自開發者社群的巨大反彈。",
+                "該事件的迴響與討論程度已在 GitHub 上創下歷史紀錄。"
+              ],
+              "why": "這顯示出 Anthropic 的相關變更或決策對開發者生態系帶來重大影響與高度關注。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 30,
+                "comments": 5,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=50983734",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
+              "url": "https://motionscript.dev",
+              "tldr": "Motionscript 是一款專為解說影片打造的動態圖形編輯器與引擎，桌面版免費且免註冊，採用指令而非關鍵影格機制，並提供開源 SDK。",
+              "points": [
+                "採用指令（Commands）取代傳統關鍵影格（Keyframes），由引擎自動計算補間動畫",
+                "桌面版完全免費且免註冊帳號，專案檔案皆儲存於本機，確保使用者資料所有權與隱私",
+                "提供豐富組件與可重複使用的 Blocks 庫，其底層 SDK 在 GitHub 上以 Apache 2.0 協議開源"
+              ],
+              "why": "它透過指令式動畫與本機優先設計降低了影片動畫的製作門檻，並藉由開源 SDK 為開發者與 AI 代理自動化生成影片提供高擴充性。",
+              "meta": {
+                "source": "HN Show",
+                "score": 6,
+                "comments": 5,
+                "readingTime": 4,
+                "hnUrl": "https://news.ycombinator.com/item?id=50980645",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+              "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+              "tldr": "知名創投 a16z 合夥人 Martin Casado 表示，雖然 AI 帶來新型資安威脅，但防衛方同樣能獲得 AI 加護，因此無需過度恐懼 AI 資安末日。",
+              "points": [
+                "Martin Casado 認為 AI 網路安全風險極低，因為 AI 在讓任何人成為頂級駭客的同時，也讓防禦者具備同等的頂級防衛能力。",
+                "他將目前的 AI 資安攻擊潮比喻為 Y2K 事件，認為這只是修補漏洞過程中的短期陣痛期，最終系統會變得更安全。",
+                "具備 DoD 資安背景的 Casado 坦承不熟悉 AI 生物武器等其他領域風險，但對電腦網路系統的防禦能量充滿信心。"
+              ],
+              "why": "這則新聞提供來自權威資安專家兼創投的獨到視角，有助於緩解企業與 CISO 對 AI 網路攻擊的過度焦慮並重新評估防禦策略。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 3,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-20",
       "title": "🗞️ AI 每日摘要 · 2026-12-20",
