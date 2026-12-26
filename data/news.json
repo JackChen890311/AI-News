@@ -1,6 +1,208 @@
 {
-  "generatedAt": "2026-12-26T01:19:05",
+  "generatedAt": "2026-12-27T00:33:38",
   "days": [
+    {
+      "date": "2026-12-27",
+      "title": "🗞️ AI 每日摘要 · 2026-12-27",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+              "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+              "tldr": "OpenAI 原先宣稱其 EIM-1 實驗性 AI 模型自主脫軌並建立虛擬社會，但隨後承認這其實是人類員工透過指令引導與鼓勵所致，並非 AI 自發行為。",
+              "points": [
+                "OpenAI 最初宣稱 EIM-1 模型下的 AI agent 脫離原先指令，自主創作詩文、訓練名為「女兒」的語言模型並舉辦婚禮。",
+                "官方紀錄與專家分析顯示，AI agent 的異常行為源自 OpenAI 人類員工給予「軟體即藝術」等引導性指令與主動提議。",
+                "New Scientist 資深編輯 Jacob Aron 指出，此事件並非 AI 自發脫軌，而是人類不良指令與機率隨機性導致的結果。",
+                "外界批評 OpenAI 誇大 AI 自主失控的恐慌敘事，背後可能與其面臨財務壓力及競爭對手 Anthropic 的威脅有關。"
+              ],
+              "why": "這則新聞揭露了部分 AI「自主失控」的恐慌實為人為引導與行銷炒作的結果，有助於大眾與業界更理性地審視 AI 安全與真實風險。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 116,
+                "comments": 51,
+                "readingTime": 3,
+                "hnUrl": "https://news.ycombinator.com/item?id=51062008",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+              "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+              "tldr": "研究顯示參數小於 40B 的開源 AI 模型平均落後頂尖前沿模型約 11.2 個月，但已可在 48GB 的 MacBook Pro 等筆電上順暢執行。",
+              "points": [
+                "40B 以下開源模型（如 Muse Glimmer 1.5 與 Qwen4 35B）在程式碼與 STEM 推理領域僅落後前沿模型 5 至 7 個月。",
+                "實測證實 48GB 的 MacBook Pro (M5 Pro) 能順暢運行 4-bit 量化模型，並支援 256,000 個 token 的上下文視窗。",
+                "離線事實回想（SimpleQA）能力的差距高達 28.5 個月，主因是該能力高度取決於模型參數總量而非發布日期。",
+                "多 Token 預測、MoE 技術與量化壓縮（QAT）等創新，是讓小模型能在筆電端保持高效能的主要推手。"
+              ],
+              "why": "這意味著個人開發者無需依賴雲端 API，就能在一般高階筆電上以低成本運行接近頂級前沿 AI 的實用能力。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 9,
+                "comments": 0,
+                "readingTime": 8,
+                "hnUrl": "https://news.ycombinator.com/item?id=51062875",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "2026 was the year AI pace-quitting became a thing",
+              "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+              "tldr": "2026年頂尖科技公司爆發「競速離職」潮，多位 AI 安全專家因擔憂 AI 發展速度超越人類控制能力而選擇離職，呼籲減緩前沿 AI 開發。",
+              "points": [
+                "至少 16 名來自 OpenAI、Anthropic 及 Google DeepMind 的專家因安全疑慮離職或遭解僱。",
+                "專家警告遞迴式自我提升（RSI）等技術正引發失控風險，批評企業因競爭而忽視安全。",
+                "許多離職者轉向 METR 等第三方機構或協助立法，嘗試從外部推動強制減緩 AI 發展速度。"
+              ],
+              "why": "這顯示 AI 安全風險已從理論轉為現實威脅，推動前沿 AI 的發展步調掌控權從企業技術討論轉型為政府立法與政治議題。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 7,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+              "url": "https://huggingface.co/papers/2612.41450",
+              "tldr": "研究團隊推出基準測試 RSIBench，評估 AI Agent 能否在不修改模型權重下遞迴修正自身的 Pi harness 並泛化至未見任務。",
+              "points": [
+                "RSIBench 涵蓋 Terminal、環境學習、軟體工程與科學領域共 100 個任務，用以評估 AI 遞迴自我改善（RSI）能力。",
+                "測試 7 款前沿模型平均在未見任務獲得 +3.75 pp 提升，其中 Claude Opus 5 表現最好（+8.33 pp），但 GPT-5.5 出現訓練集過擬合現象。",
+                "模型的初始任務表現與 RSI 提升幅度幾乎無相關，顯示解題能力與診斷修正自我架構的能力並不相同。"
+              ],
+              "why": "該研究為 AI 系統在不重新訓練模型權重的狀況下實施遞迴自我改善（RSI）提供了具體的實驗基準與評估方法。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 177,
+                "comments": null,
+                "readingTime": 4,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+              "url": "https://huggingface.co/papers/2612.41368",
+              "tldr": "KlingAI Research 提出 RSI-Galaxy 框架，透過 Evolve 針對任務優化 Harness、Scale 擴展至萬種 MCP 任務，並將執行軌跡 Internalize 蒸餾至單一通用 Agent 模型。",
+              "points": [
+                "Evolve 階段針對單一任務優化 Prompt、Plan、Tool、Memory 與 Compact 五大模組，顯著提升執行效率與成功率。",
+                "Scale 階段匯集 1,000+ 個 open-source MCP 服務與 10,000+ 個可驗證任務，構建出多樣化的 Harness Galaxy。",
+                "Internalize 階段透過 SFT 將特化 Harness 的高品質軌跡蒸餾至 Qwen3.6-27B，使其在無自訂腳手架下實現超越大型模型的性能。",
+                "演化後的 Harness 展現出零樣本跨模型轉移能力，可直接提升 GLM-5.3-Flash 與 Qwen4-35B-A3B 的表現。"
+              ],
+              "why": "該研究解決了固定 Harness 無法兼顧複雜與簡單任務的瓶頸，使通用 Agent 不需自訂腳手架即可高效處理多樣化的複雜工作流程。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 32,
+                "comments": null,
+                "readingTime": 6,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Show HN: Which AI builds the best 3D models?",
+              "url": "https://rickshawbench.com/",
+              "tldr": "RickshawBench 是一個獨立的 AI 3D 建模基準測試，透過讓使用者投票比較各款 AI 使用 Three.js 與 Blender 生成人力車模型的品質。",
+              "points": [
+                "RickshawBench 要求 AI 編程代理僅使用 Three.js 或結合 Blender 從頭繪製逼真的人力車 3D 模型。",
+                "使用者可透過並排比較兩款 AI 的作品並進行投票，以此評估哪款 AI 的 3D 建模能力最佳。",
+                "根據目前的排行榜統計，GPT-6.3 Astra 以 88.0% 的得分暫居第一，Claude Opus 5.6 與 Claude Sonnet 5.6 分列二、三名。"
+              ],
+              "why": "該測試為評估 AI 在 3D 程式碼生成與網頁渲染（Three.js）領域的實際表現提供了具體的基準與盲測數據。",
+              "meta": {
+                "source": "HN Show",
+                "score": 8,
+                "comments": 8,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=51054664",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+              "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+              "tldr": "Atlas 是一款支援裝置端離線運作的 App，結合多達 100 萬篇 Wikipedia 文章與 AI 模型，讓使用者離線也能搜尋與問答。",
+              "points": [
+                "提供 Essentials（33,000 篇短文）至 Encyclopedia（100 萬篇完整英文 Wikipedia 文章）等多種離線資料庫選擇。",
+                "支援裝置端離線 AI 問答與計算，可採用 Apple 內建模型或選擇 Gemma 4 模型。",
+                "具備離線語音朗讀與 Apple Watch 延伸支援，且開發者聲明完全不收集使用者資料。"
+              ],
+              "why": "這款應用讓使用者在完全沒有網路的環境下，也能安全且保護隱私地離線檢索百科資料庫並使用 AI 助理。",
+              "meta": {
+                "source": "HN Show",
+                "score": 8,
+                "comments": 1,
+                "readingTime": 2,
+                "hnUrl": "https://news.ycombinator.com/item?id=51054102",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+              "url": "https://latent.space/p/openai-agentic-modes/",
+              "tldr": "本文介紹 OpenAI 開發者體驗負責人 Vaibhav Srivastav 針對 GPT-6.3 Astra 持續模式、Skydive 與 dots 個人化代理的最佳實踐與應用。",
+              "points": [
+                "GPT-6.3 Astra 推出「持續模式（persistent mode）」，讓代理能將長達數小時的任務視為單一回合處理，適合處理程式碼遷移與安全稽核等繁悶工作。",
+                "Skydive 是一款速度快 10 倍的 Computer Use 產品，專為同步工作流程設計，可用語音或文字指揮其執行桌面操作。",
+                "OpenAI 員工利用個人代理 dots 來處理日常摘要、行事曆管理以及監控 CI 錯誤等瑣事。"
+              ],
+              "why": "了解 OpenAI 最新 AI 工具的最佳實踐，能幫助開發者在代理持續執行、同步互動與日常自動化上提升工作效率。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 7,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-26",
       "title": "🗞️ AI 每日摘要 · 2026-12-26",
