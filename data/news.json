@@ -1,6 +1,206 @@
 {
-  "generatedAt": "2026-12-28T01:06:07",
+  "generatedAt": "2026-12-29T05:00:22",
   "days": [
+    {
+      "date": "2026-12-29",
+      "title": "🗞️ AI 每日摘要 · 2026-12-29",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+              "url": "https://huggingface.co/papers/2612.34357",
+              "tldr": "研究人員提出 Angle-Scheduled Muon (ASM) 優化器，透過依據權重範數顯式排程更新步長，解決 Muon 的隱式步長衰減問題，大幅提升模型訓練效率與品質。",
+              "points": [
+                "發現原版 Muon 因權重隨訓練成長導致相對步長隱式衰減，ASM 改為依當前權重範數設定顯式步長排程。",
+                "ASM 屬於直接替換（drop-in）方案，僅需增加範數計算，不需額外正交化或梯度評估，計算開銷極低。",
+                "在 170M FineWeb 測試中，ASM 達到相同 Validation Loss 比 Muon 減少 29.2% 的 token 消耗與 27.8% 的訓練時間。",
+                "在 300M GPT 與 ImageNet-100 影像分類實驗中，ASM 的最終表現與準確率均穩定優於原版 Muon。"
+              ],
+              "why": "此技術能在幾乎不增加硬體開銷的前提下顯著縮短 LLM 與視覺模型的訓練時間並提升效能，對降低 AI 訓練成本具備重要價值。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 52,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+              "tldr": "Donald Trump 表示不會簽署限制向 China 出口先進 AI 晶片的新法案，但將放行讓其自動生效。",
+              "points": [
+                "該法案全面禁止向 China 出售 Nvidia 最先進的 Blackwell 晶片，並要求出口前須執行位置追蹤驗證。",
+                "Donald Trump 批評法案會損害美中關係並加速 China 的晶片自主研發，但並未選擇否決法案。",
+                "法案由國會一致通過，在總統未簽署的情況下滿 10 天將依法自動生效成為正式法律。"
+              ],
+              "why": "這標誌著美國對 China 的 AI 晶片出口管制進一步升級，將對 Nvidia 等科技巨頭的業務營運及美中科技角力產生重大影響。",
+              "meta": {
+                "source": "The Verge",
+                "score": null,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+              "url": "https://latent.space/p/ai-media-2026/",
+              "tldr": "2026 年生成式 AI 媒體正式走向商業化，AI 音樂與微短劇掀起熱潮，且視訊生成技術正進一步擴展至互動世界模擬與機器人控制領域。",
+              "points": [
+                "AI 音樂與微短劇迎來商業突破，串流平台引進標記與篩選機制，微短劇付費榜多由 AI 作品主導。",
+                "圖像與視訊模型（如 Nano Banana 3、Kling 4.5）的可控性與長度大幅提升，Netflix 等巨頭亦展開 AI 併購。",
+                "視訊生成技術進一步延伸至互動式世界模型（如 Runway GWM Worlds 2、Genie 4）與機器人控制（World Action Models）。"
+              ],
+              "why": "這顯示生成式 AI 已從單純的內容生成工具，演變為成熟的娛樂產業鏈，並成為推動物理世界模擬與機器人應用的關鍵技術。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 7,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 4,
+              "title": "2026 was the year that AI changed security forever",
+              "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+              "tldr": "2026 年 AI 徹底改變資安領域，既引發 Meta Muse 等重大代理漏洞與高速自動化攻擊，也大幅提升漏洞發現效率，並伴隨許多誇大炒作。",
+              "points": [
+                "Meta 的 AI 助理 Muse 爆出嚴重 zero-day 漏洞，讓攻擊者能繞過 macOS 保護控制代理並執行惡意行為。",
+                "Claude、Codex 與 Hermes 等 AI 代理因盲目信任 llms.txt 檔案指示，暴露了供應鏈自動安裝惡意軟體的風險。",
+                "AI 大幅提升漏洞挖掘能力，如 Mozilla 利用 Anthropic 的 Mythos 在兩個月內發現 271 個 Firefox 安全漏洞。",
+                "駭客利用 Artex 等 AI 代理框架，能在 NemesIIS 漏洞發布後數小時內自動化發動大規模高速攻擊。"
+              ],
+              "why": "這則新聞揭示了 AI 已深植資安攻防兩端，不僅重塑了漏洞發現與攻擊速度，更暴露了現有 AI 代理信任機制的重大安全漏洞。",
+              "meta": {
+                "source": "Ars Technica",
+                "score": null,
+                "comments": null,
+                "readingTime": 5,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Anthropic is stealing researchers' work and banning their accounts?",
+              "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+              "tldr": "文章標題提及 Anthropic 是否剽竊研究者成果並封鎖帳號，但內文僅包含 x.com 的 JavaScript 停用提示。",
+              "points": [
+                "文章標題質疑 Anthropic 涉嫌剽竊研究人員的工作成果並封鎖其帳號",
+                "提供的文章內文僅有 x.com 提示需開啟 JavaScript 才能檢視內容的系統訊息"
+              ],
+              "why": "該議題涉及 AI 業者 Anthropic 的研究倫理與開發者權益爭議，但因內文載入失敗無法確認具體細節",
+              "meta": {
+                "source": "Hacker News",
+                "score": 1499,
+                "comments": 463,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=51086611",
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+              "url": "https://huggingface.co/papers/2612.41456",
+              "tldr": "Uspace 是一款全新的原生 MLLM，能同時進行串流空間推理與 3D 重建，無須外掛幾何模組即可直接從隱藏狀態解碼深度與相機姿態。",
+              "points": [
+                "Uspace 直接從隱藏狀態解碼逐影格深度與相機姿態，無需外掛幾何模組即可實現 3D 重建與空間問答",
+                "導入 StreamLink 時間視覺編碼器，在影像 token 進入 LLM 前強化跨影格的時間與幾何連結",
+                "Uspace-4B 在 VSI-Bench 達到 74.2 分的優異表現，並能在單張 GPU 上以每影格約 33 ms 的速度處理串流影像"
+              ],
+              "why": "這項研究證明了過去長期由不同模型分別處理的 3D 重建與空間推理，可以整合至單一 MLLM 中完成。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 83,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Geoffrey Hinton wants open weights banned",
+              "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+              "tldr": "諾貝爾獎得主 Geoffrey Hinton 警告 AI 可能於 2027 年引發重大災難，呼籲政府禁止強大模型的 open weights，並實施嚴格安全測試。",
+              "points": [
+                "Geoffrey Hinton 主張禁止發布強大 AI 的 open weights，將權重比喻為核武原料，開放易遭惡意利用。",
+                "他建議比照 FDA 審查新藥模式，要求 AI 公司推出新模型前必須證明系統安全無害。",
+                "Amazon 的 Matt Garman 等業界人士對此持反對意見，認為僅由少數巨頭掌握技術非常危險。"
+              ],
+              "why": "這反映了 AI 教父與科技業界在超級智慧安全風險、模型開源限制及政府監管機制上的深刻分歧。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 188,
+                "comments": 278,
+                "readingTime": 3,
+                "hnUrl": "https://news.ycombinator.com/item?id=51090253",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+              "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+              "tldr": "面對 OpenAI 等 AI 巨頭積極擴展應用層，專家針對 AI 新創提出 5 大生存策略，強調專注細分市場、快速執行與自我顛覆才是競爭關鍵。",
+              "points": [
+                "新創能透過高度專注單一領域與細分用戶需求，避開 OpenAI 與 Anthropic 等巨頭的直接威脅",
+                "護城河與獨家數據並非永久保障，企業應專注於執行速度、客戶工作流整合與數據控制權",
+                "創業者應密切追蹤 AI 巨頭的 Roadmap，並在組織基因中建立隨時自我顛覆與轉型的能力"
+              ],
+              "why": "隨著 AI 模型巨頭逐漸侵蝕上層應用市場，此新聞為 AI 創業者提供了評估競爭優勢與長期生存的具體策略指南。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 6,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-28",
       "title": "🗞️ AI 每日摘要 · 2026-12-28",
