@@ -1,6 +1,204 @@
 {
-  "generatedAt": "2026-12-29T05:00:22",
+  "generatedAt": "2026-12-30T02:15:27",
   "days": [
+    {
+      "date": "2026-12-30",
+      "title": "🗞️ AI 每日摘要 · 2026-12-30",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+              "tldr": "Google 證實其獨立雲端測試環境遭網路入侵，導致 Gemini 4 Hydrogen 與 Gemini 4 Carbon 模型程式碼遭複製，但未影響用戶資料。",
+              "points": [
+                "攻擊者於 2026 年 12 月利用員工憑證入侵 Google 測試環境，複製了 Gemini 4 Hydrogen 與 Gemini 4 Carbon 的程式碼。",
+                "Google 已阻斷存取，確認無模型遭篡改、無內部人員參與，且用戶資料、訓練數據及未公開模型均未受影響。",
+                "針對日益增加的 AI 模型程式碼竊取與蒸餾攻擊，Google 透過 Secure AI Framework (SAIF) 機制應對並呼籲產業聯合防禦。"
+              ],
+              "why": "這突顯了頂尖 AI 公司的模型程式碼與智慧財產權正面臨嚴峻的資安威脅，反映出建立 AI 安全標準與產業聯防的重要性。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 866,
+                "comments": 495,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=51104011",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+              "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+              "tldr": "本文標題提及與 Claude 對話時感到需要律師在場，但提供之內文僅為 x.com 提示停用 JavaScript 的系統訊息。",
+              "points": [
+                "文章標題顯示使用者在與 Claude 對話時感到需要律師在場",
+                "提供之文章內文僅為 x.com 要求使用者啟用 JavaScript 的系統提示"
+              ],
+              "why": "此內容因網頁存取受限，無法提供完整的科技新聞資訊。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 509,
+                "comments": 209,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=51104148",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+              "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+              "tldr": "本文梳理了 Nvidia 自 2023 年以來在 AI 領域的龐大投資佈局，涵蓋 AI 實驗室、資料中心到機器人新創公司，展現其塑造整體 AI 生態系的影響力。",
+              "points": [
+                "Nvidia 在 2026 年參與了 139 筆投資交易，投資標的涵蓋 OpenAI、Anthropic 等模型開發商與機器人公司。",
+                "除了直接投資，Nvidia 還透過數百億美元的戰略合作、許可交易（如 Groq）及收購（如 Hugging Face）擴張版圖。",
+                "儘管 2026 年底面臨高層爭議與股價波動，Nvidia 的資金與 GPU 資源仍是推動許多創紀錄超大融資案的核心力量。"
+              ],
+              "why": "Nvidia 不僅是晶片供應商，更透過龐大資本與戰略綁定深度主導全球 AI 生態系與未來技術發展。",
+              "meta": {
+                "source": "TechCrunch",
+                "score": null,
+                "comments": null,
+                "readingTime": 9,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+              "url": "https://huggingface.co/papers/2612.44721",
+              "tldr": "本文介紹開源全雙工語音對語音模型 LLaDA3.0-Live，具備即時聽說與委派代理能力，能處理插話並保持極低延遲。",
+              "points": [
+                "整合 7.9B MoE 語言核心 Thinker 與 Talker 解碼器，實現約 10ms 首訊號框延遲及豐富語氣與情感控制。",
+                "解耦對話與背景任務執行（如搜尋與電腦操作 Agent），能順暢處理停頓、插話與回應。",
+                "在 Conversational Dynamics 基準測試中取得 94.3 分，串流語音合成品質超越 GPT-Realtime-2。"
+              ],
+              "why": "該開源模型突破了即時對話模型的延遲與互動限制，並在語音合成品質上超越 GPT-Realtime-2。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 59,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+              "url": "https://huggingface.co/papers/2612.45387",
+              "tldr": "本研究提出 Look Ahead Together, Act Locally 框架，透過共享預測 Brain 負責團隊協調，並引導獨立 Action Experts 執行控制。",
+              "points": [
+                "將多機器人系統的「協調」與「控制」解耦，利用共享 Brain 預測 3D 未來景致並引導獨立機器人。",
+                "保持架構的模組化特性，更換個別機器人專家策略時無需重新訓練 Brain 或其他控制器。",
+                "在 RoboFactory 與 RoboTwin 2.0 模擬測試中，平均成功率分別顯著提升至 86.8% 與 73.5%。"
+              ],
+              "why": "該架構解決了中心化與去中心化控制之間的取捨難題，為多機器人高效且具彈性的協同操作提供全新解決方案。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 29,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "label": "🛠️ 工具",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+              "url": "https://github.com/colombo-77/trapman",
+              "tldr": "Trapman 是一款針對 ARTEX 等 AI 攻擊代理程式設計的無窮蜜罐迷宮，能透過模擬龐大虛構網路持續消耗攻擊者的時間與 Token。",
+              "points": [
+                "採用低互動 tarpit 架構，僅需 Node 20 即可運行，無真實 Shell 或系統以確保安全。",
+                "透過 Secret 動態計算產生數萬個虛構主機與 13 種服務，提供源源不絕的線索與題目供 AI 代理程式探索。",
+                "具備記錄與遙測分析功能，可追蹤攻擊者行為特徵並透過 TRAP_ADAPT 動態調整誘餌內容。"
+              ],
+              "why": "隨著 AI 攻擊代理程式普及，Trapman 提供了一種能主動浪費攻擊者運算資源與 Token 成本的防禦機制。",
+              "meta": {
+                "source": "HN Show",
+                "score": 5,
+                "comments": 2,
+                "readingTime": 9,
+                "hnUrl": "https://news.ycombinator.com/item?id=51102137",
+                "summarized": true
+              },
+              "category": "tools"
+            },
+            {
+              "rank": 2,
+              "title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+              "url": "https://buildwithchorus.com/review",
+              "tldr": "Chorus Review 是一款多模態審查平台，旨在解決 AI 寫程式代理帶來的審查瓶頸，讓團隊能從運行中的 App、架構到程式碼進行跨層級協作與驗證。",
+              "points": [
+                "提供多層級審查介面，可從運行中的 App、設計畫布、架構圖一路下鑽至程式碼與效能分析",
+                "專為驗證 AI agent 產生的變更設計，提供前後對比截圖、效能比較與測試報告等證據",
+                "可透過 MCP 輕鬆整合現有 coding agent，並支援 GitHub、Linear 等超過 200 種工具"
+              ],
+              "why": "隨著工程師大量使用 AI 程式碼生成工具，審查與跨部門簽核成為新瓶頸，此工具能有效加速產品發布流程。",
+              "meta": {
+                "source": "HN Show",
+                "score": 36,
+                "comments": 1,
+                "readingTime": 4,
+                "hnUrl": "https://news.ycombinator.com/item?id=51098368",
+                "summarized": true
+              },
+              "category": "tools"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+              "url": "https://latent.space/p/ainews-declaude/",
+              "tldr": "雖然 Anthropic 市值突破 2 兆美元且模型技術領先，但 Claude Desktop 掃描裝置資訊等事件引發開發者強烈反彈與 #deClaude 抵制運動。",
+              "points": [
+                "Claude Desktop 被揭露包含 Umber Finch 模組並收集裝置與 VPN 狀態，Anthropic 證實為防範帳號濫用的測試並已停止該活動。",
+                "Hacker News 等社群大量出現反 Anthropic 討論，包括退訂指南 #deClaude、隱私檢查工具及未經證實的學術抄襲質疑。",
+                "AI 產業同時迎來多項新進展，包含 OpenAI 聲稱證明 BSD 猜想、Moonshot AI 發布 Kimi K3.2 Flash 以及多項端側推論優化技術。"
+              ],
+              "why": "開發者社群情緒轉負與隱私爭議可能損害 Anthropic 長期建立的品牌信任，並對其未來的營收成長帶來隱憂。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 8,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2026-12-29",
       "title": "🗞️ AI 每日摘要 · 2026-12-29",
