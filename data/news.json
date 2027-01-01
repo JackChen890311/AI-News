@@ -1,6 +1,201 @@
 {
-  "generatedAt": "2027-01-01T01:59:53",
+  "generatedAt": "2027-01-02T02:24:12",
   "days": [
+    {
+      "date": "2027-01-02",
+      "title": "🗞️ AI 每日摘要 · 2027-01-02",
+      "sections": [
+        {
+          "id": "headline",
+          "label": "🔥 頭條",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+              "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+              "tldr": "本討論探討矽谷對 AI 的迷戀如何展現出類似宗教的狂熱，並分析科技富豪的理想主義與歷史上技術發展伴隨的神秘主義現象。",
+              "points": [
+                "留言批評 Peter Thiel、Zuckerberg 與 Musk 等科技富豪企圖以宗教式的宏圖重塑世界，卻忽視了真實世界的複雜性。",
+                "網友引用《Techgnosis》一書指出，從收音機、電磁學到現代 Cyberspace，科技進展歷來皆與神秘主義及宗教直覺緊密相連。",
+                "討論分析宗教可分為集體社會現象與個人精神實踐，對 AI 的追捧反映了人類對終極目標（Ultimate concern）的社會性集結。",
+                "有從業者表達對 AI 影響就業的焦慮，期望 AI 研發未來能將焦點轉向程式員以外的其他專業領域。"
+              ],
+              "why": "這則新聞與討論從人文與歷史角度解構了當前 AI 熱潮，幫助大眾理解科技狂熱背後的心理、文化與社會動機。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 301,
+                "comments": 217,
+                "readingTime": 4,
+                "hnUrl": "https://news.ycombinator.com/item?id=51147543",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 2,
+              "title": "The frustrations of Show HN in the AI age",
+              "url": "https://timjansen.id/p/feed/post/21",
+              "tldr": "文章提及 Show HN 在 AI 時代的挫折，並說明該頁面需透過 JavaScript 載入內容，未啟用時則提供 JSON 與 OPML 等替代檔案。",
+              "points": [
+                "網頁需啟用 JavaScript 才能顯示貼文與個人檔案內容",
+                "若無 JavaScript，貼文可透過 /feed.json 供 feed reader 追蹤",
+                "個人資料另提供 about.md、contact.vcf 與 following.opml 等格式"
+              ],
+              "why": "凸顯了現代網頁對 JavaScript 的依賴程度，以及提供機器可讀格式作為替代方案的必要性。",
+              "meta": {
+                "source": "Hacker News",
+                "score": 154,
+                "comments": 109,
+                "readingTime": 1,
+                "hnUrl": "https://news.ycombinator.com/item?id=51147905",
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 3,
+              "title": "SpaceXSI Releases Grok 5 Beta: 1.8T Looped Transformer with 576K Context",
+              "url": "https://spacexsi.com/news/grok-5",
+              "tldr": "SpaceXSI 推出 Grok 5 Beta，這是一款擁有 1.8 兆參數的 Looped Transformer 模型，主打強大的工程與程式開發能力。",
+              "points": [
+                "Grok 5 擁有 1.8 兆參數，由 22 萬張 NVIDIA GPUs 耗時 11 天以自研 C++ 技術棧訓練而成。",
+                "在 SpaceX 的 GNC 與 TeslaBench 等真實物理與汽車工程測試中刷新紀錄並超越現有模型。",
+                "配備專屬 CUDA 推理引擎，每張 GPU 的 Token 處理量提升 5 倍，並提供更具競爭力的 API 價格。"
+              ],
+              "why": "Grok 5 在極大規模的算力與工程測試上展現突破，加速 AI 在航太、自動駕駛與軟體工程等硬核領域的實際應用。",
+              "meta": {
+                "source": "ML News",
+                "score": null,
+                "comments": null,
+                "readingTime": 8,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 4,
+              "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+              "tldr": "Anthropic 承認無意間將用戶的 Claude 對話標題與位置資料傳送給第三方反欺詐平台 Sift 長達兩年多，目前正進行數據刪除。",
+              "points": [
+                "Anthropic 自 2024 年起將 Claude 的對話標題、專案名稱及行動裝置位置等資料誤傳給第三方業者 Sift。",
+                "洩漏的對話標題可能包含用戶 Prompt 的逐字內容；Anthropic 表示 Sift 已保證該資料未用於訓練模型。",
+                "此前 Anthropic 才剛移除「Umber Finch」與「Glistening Summit」等背景收集裝置資訊的工具。",
+                "CTO Rahul Patil 表示將發布隱私原則，並針對供應商與數據收集行為進行全面審查。"
+              ],
+              "why": "這突顯了大型 AI 廠商在防詐機制與用戶數據隱私之間的管理疏漏，引發對對話隱私與數據安全的疑慮。",
+              "meta": {
+                "source": "The Verge",
+                "score": null,
+                "comments": null,
+                "readingTime": 2,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            },
+            {
+              "rank": 5,
+              "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+              "url": "https://huggingface.co/papers/2612.51119",
+              "tldr": "本文提出 RoboITT 後訓練方法，透過重播機器人失敗嘗試並進行主動與被動接管，顯著提升 VLA 策略的任務成功率。",
+              "points": [
+                "RoboITT 包含「主動接管」（在錯誤發生前教導預防）與「被動接管」（在錯誤發生時教導恢復）兩種機制。",
+                "在 50 個 RoboTwin 2.0 模擬任務中，經過兩輪訓練使 Clean 條件下的成功率從 70.68% 提升至 83.28%。",
+                "在 5 個實體機器人任務中，平均成功率從原本的 14% 大幅提升至第一輪的 67% 及第二輪的 84%。"
+              ],
+              "why": "該方法為機器人策略微調提供了一種實用且高效的方式，能夠有效利用失敗嘗試來教導機器人預防與修復錯誤。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 20,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "headline"
+            }
+          ]
+        },
+        {
+          "id": "research",
+          "label": "🔬 研究",
+          "items": [
+            {
+              "rank": 1,
+              "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+              "url": "https://huggingface.co/papers/2612.51192",
+              "tldr": "DreamOne 提出一種測試階段自我改進框架，透過世界動作模型（WAMs）的影片生成與理解進行自我獎勵，無須額外動作示範即可提升機器人在未見任務的泛化能力。",
+              "points": [
+                "利用 WAMs 生成未見任務的未來影片軌跡，並透過影片理解技術評估與篩選成功的夢境軌跡。",
+                "將篩選出的影片用於測試階段微調（test-time finetuning），完全不需要額外的實體互動或動作標籤。",
+                "在模擬與真實 Franka 機器人操縱實驗中，DreamOne 大幅提升對新任務的泛化能力並展現良好的 scaling 潛力。"
+              ],
+              "why": "該研究證明僅透過純影片想像與自我評估就能優化機器人動作預測，為通用多模態與機器人模型的訓練提供全新的高效方向。",
+              "meta": {
+                "source": "HF Daily Papers",
+                "score": 26,
+                "comments": null,
+                "readingTime": 1,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            },
+            {
+              "rank": 2,
+              "title": "Marlin-4B: 2.6 GB Silent-Reasoning Model Reaches 115 tok/s Locally",
+              "url": "https://github.com/simeronAI/marlin",
+              "tldr": "Simeron Technologies 推出開放權重模型 Marlin-4B，在 2.6 GB 體積與 114.9 tok/s 本地速度下達到媲美 24B 模型的高推論表現。",
+              "points": [
+                "Marlin-4B 僅佔 2.6 GB 記憶體，在 Apple M4 Max 上解碼速度達 114.9 tok/s，6-exam 評測均分媲美 Devstral Small 2 24B 並超越多款 8B 至 14B 模型。",
+                "採用循環 KV 記憶體（Recurrent KV Memory）機制，完全不增加額外架構參數即可進行隱式推理（Silent-Reasoning）。",
+                "系列亦包含純自蒸餾的 Marlin-4B-Dory 與更強大的 Marlin-9B，支援以 llama.cpp、Ollama 與 vLLM 進行本地部署。"
+              ],
+              "why": "該新聞展示了極小型的 4B 輕量模型能透過架構創新，在一般裝置上以高解碼速度達成媲美大尺寸模型的推論能力。",
+              "meta": {
+                "source": "ML News",
+                "score": null,
+                "comments": null,
+                "readingTime": 8,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "research"
+            }
+          ]
+        },
+        {
+          "id": "opinion",
+          "label": "💭 觀點",
+          "items": [
+            {
+              "rank": 1,
+              "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+              "url": "https://latent.space/p/ainews-grok-5/",
+              "tldr": "SpaceXSI 發布 Grok 5 模型，憑藉大幅提升的性能躍升全球前三大 AI 模型，並在 AI 研究與知識工作評測中榮獲第一。",
+              "points": [
+                "Grok 5 在 SemiAnalysis GDPx 與 Mercor APEX-Agents 等獨立評測中位居前列，效能媲美 GPT-6.3 Astra 且任務成本僅約一半。",
+                "採用 1.8T 參數的循環（Looped）架構，證明循環深度技術已成功應用於頂尖 AI 模型預訓練中。",
+                "主打對網路安全、生物醫學與 AI 研究不設限制（Anti-refusal），並在 FrontierRSI 的 24 項 AI 研究任務中登頂。"
+              ],
+              "why": "Grok 5 的突破驗證了循環 Transformer 架構在頂尖大模型的可行性，並讓 SpaceXSI 成功晉升為能與 OpenAI 和 Anthropic 抗衡的三大 AI 巨頭之一。",
+              "meta": {
+                "source": "Latent Space",
+                "score": null,
+                "comments": null,
+                "readingTime": 8,
+                "hnUrl": null,
+                "summarized": true
+              },
+              "category": "opinion"
+            }
+          ]
+        }
+      ],
+      "itemCount": 8
+    },
     {
       "date": "2027-01-01",
       "title": "🗞️ AI 每日摘要 · 2027-01-01",
