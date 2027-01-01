@@ -34,7 +34,7 @@
 ```
 Hacker News 首頁 + Show HN
 + OpenAI / Anthropic（Claude）/ DeepMind / Hugging Face / TechCrunch / Verge / Ars
-+ HF Daily Papers + Latent Space
++ HF Daily Papers + Latent Space + ML News（mlnews.fyi）
   → AI 關鍵字過濾（官方 lab 與論文池直接放行）
   → 跨來源排序（新舊 × 來源權重 × 社群熱度；客戶案例等噪音降權）
   → 先填研究/工具/觀點，頭條最後；單一來源最多 2 則

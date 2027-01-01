@@ -89,13 +89,17 @@ SOURCES: list[Source] = [
     Source("latentspace", "Latent Space",
            "https://www.latent.space/feed",
            weight=1.0, default_category="opinion"),
+    # 社群聚合：每日 ML 論文、系統深入分析、觀點與模型發布
+    Source("mlnews", "ML News", "https://mlnews.fyi/rss", weight=1.0),
 ]
 
 SOURCE_BY_ID = {s.id: s for s in SOURCES}
 
 # 信任來源：官方實驗室 / 平台 blog、論文池，整個 feed 都是 AI 內容，
 # 不用再過 AI 關鍵字（不然 "Genie 4"、"SynthID Bio" 這種標題會被誤殺）。
-TRUSTED_SOURCES = {"openai", "anthropic", "deepmind", "huggingface", "hf_papers", "latentspace"}
+TRUSTED_SOURCES = {
+    "openai", "anthropic", "deepmind", "huggingface", "hf_papers", "latentspace", "mlnews"
+}
 
 # ---------- 關鍵字 ----------
 
